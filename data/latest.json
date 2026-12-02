@@ -1,14 +1,14 @@
 {
-  "report_date": "2026-12-01",
-  "generated_at": "2026-12-01T16:15:16Z",
+  "report_date": "2026-12-02",
+  "generated_at": "2026-12-02T16:14:40Z",
   "summary": {
     "total_tracked": 15,
-    "fetched_ok": 5,
+    "fetched_ok": 3,
     "fetch_error": 0,
     "has_changes": 0,
     "new_alerts": 0,
     "skipped": 10,
-    "note": "hn.algolia.com DNS 不可达（需在环境网络设置放行）；api.github.com 可用（4/4）；crit 四家用 WebSearch 兜底，均无晚于 baseline 的新动态；其余沿用 baseline。"
+    "note": "hn.algolia.com、openai.com、raycast.com 等域名需加入会话网络白名单；仅 api.github.com 与 WebSearch 可用。"
   },
   "competitors": [
     {
@@ -24,10 +24,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。第三方 havoptic 称 11/06 上线 Realtime voice chat（Agents Window/IDE/web/iOS 与 agent 实时语音通话，Grok Voice）；11/05 Live app build 同前。",
       "content_hash": "来源：WebSearch 结果，非官方原文。第三方 havoptic 称 11/06 上线 Realtime voice chat（Agents Window/IDE/web/iOS 与 agent 实时语音通话，Grok Voice）；11/05 Live app build 同前。",
-      "last_seen_at": "2026-12-01T16:15:16Z",
+      "last_seen_at": "2026-12-02T16:14:40Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 兜底（第三方转述，非官方原文）：本次检索未发现晚于 baseline 的新动态。"
+      "no_change_reason": "来源：WebSearch 结果，非官方原文。本次检索未发现 12 月新动态（HN/官方源域名不可达）。"
     },
     {
       "id": "openai",
@@ -36,7 +36,7 @@
       "threat": "crit",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
+      "fetch_status": "skipped",
       "fetched_urls": [
         "WebSearch: OpenAI ChatGPT new features agent workspace November 2026"
       ],
@@ -45,7 +45,7 @@
       "last_seen_at": "2026-12-01T16:15:16Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 兜底（第三方转述，非官方原文）：本次检索未发现晚于 baseline 的新动态。"
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
     },
     {
       "id": "windsurf",
@@ -54,7 +54,7 @@
       "threat": "crit",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
+      "fetch_status": "skipped",
       "fetched_urls": [
         "WebSearch: Windsurf Devin Desktop changelog new features 2026"
       ],
@@ -63,7 +63,7 @@
       "last_seen_at": "2026-12-01T16:15:16Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 兜底（第三方转述，非官方原文）：本次检索未发现晚于 baseline 的新动态。"
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
     },
     {
       "id": "claude-ai",
@@ -78,10 +78,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。support.claude.com release notes 摘要：11/12 Claude Meetings（Claude 以可见参与者加入 Google Meet，记笔记并生成 artifact，Team/Enterprise beta）；11/06 Claude Duet（Pro/Max 研究预览，Claude 作为主动 agent 的新 app）；11/17 Desktop release channels；Chat 与 Cowork 共享一个 projects/artifacts 入口。",
       "content_hash": "来源：WebSearch 结果，非官方原文。Claude Code 近期版本：v2.1.326（Code Mode 支持 agent teams，/rewind 与后台 session 修复）、v2.1.328（11/19，140+ 变更）。官方 changelog 未能直接抓取，各第三方来源版本信息互相不一致。",
-      "last_seen_at": "2026-12-01T16:15:16Z",
+      "last_seen_at": "2026-12-02T16:14:40Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 兜底（第三方转述，非官方原文）：本次检索未发现晚于 baseline 的新动态。"
+      "no_change_reason": "来源：WebSearch 结果，非官方原文。本次检索未发现 12 月新动态（HN/官方源域名不可达）。"
     },
     {
       "id": "github-copilot",
@@ -99,7 +99,7 @@
       "last_seen_at": "2026-12-01T16:15:16Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未抓取（hn.algolia.com 等 DNS 不可达），沿用 baseline，无新动态。"
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
     },
     {
       "id": "gemini",
@@ -117,7 +117,7 @@
       "last_seen_at": "2026-12-01T16:15:16Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未抓取（hn.algolia.com 等 DNS 不可达），沿用 baseline，无新动态。"
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
     },
     {
       "id": "linear",
@@ -135,7 +135,7 @@
       "last_seen_at": "2026-12-01T16:15:16Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未抓取（hn.algolia.com 等 DNS 不可达），沿用 baseline，无新动态。"
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
     },
     {
       "id": "producthunt-ai",
@@ -151,7 +151,7 @@
       "last_seen_at": "2026-12-01T16:15:16Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未抓取（hn.algolia.com 等 DNS 不可达），沿用 baseline，无新动态。"
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
     },
     {
       "id": "github-cc-ecosystem",
@@ -169,12 +169,12 @@
       ],
       "raw_snapshot": "来源：GitHub 开源仓库，非官方。GitHub API 4/4 成功(各查询仅读取前约 100k 字符)。近期活跃仓库 full_name: morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, DietrichGebert/ponytail, farion1231/cc-switch, stablyai/orca, paperclipai/paperclip, thedotmack/claude-mem, alchaincyf/fanbox, realZillionX/InspireSkill, luojiahai/code-by-wire, Surething-io/cockpit, dotdevdotdev/agentwire-dev, alexjbarnes/cockpit, Innovology/claude-dispatcher, trevormil/TerMinal, martinbon39/agora, itguyvv/CodeCockpit, cosmix/loom, iAmCorey/kooky, c4rl05/agent-race-control, rayngnpc/mkcrew, Sumit4codes/antiroute, alliecatowo/glassy, artengin/claude-starred, IWhitebird/claude-jr, nextlevelbuilder/ui-ux-pro-max-skill, Graphify-Labs/graphify, JuliusBrussee/caveman, Leonxlnx/taste-skill, addyosmani/agent-skills, Panniantong/Agent-Reach, tt-a1i/archify, Egonex-AI/Understand-Anything, heygen-com/hyperframes, ruvnet/RuView, NovusEdge/glowup, Aquaticats/Monochromatic, foolish-dev/teleia, Postmodum37/simple-claude-code-statusline, shehab267/ccbrief, arikechen/ATF, handmux/handmux, wilsen0/moku, nashory/agent-cockpit, wallacemartinss/cc-cockpit, garrytan/gstack, levibe/claude-code-statusline, GaoSSR/best-claude-hud",
       "content_hash": "来源：GitHub 开源仓库，非官方。GitHub API 4/4 成功(各查询仅读取前约 100k 字符)。近期活跃仓库 full_name: morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, DietrichGebert/ponytail, farion1231/cc-switch, stablyai/orca, paperclipai",
-      "last_seen_at": "2026-12-01T16:15:16Z",
+      "last_seen_at": "2026-12-02T16:14:40Z",
       "changes": [],
       "key_findings": [
         "命中 cockpit/terminal 关键词，推断：macOS 原生，但仅 8 stars，无 menu bar / live link / 人在图内 的原文依据，结构重叠低"
       ],
-      "no_change_reason": "本次 4/4 API 成功；基线外仅 garrytan/gstack（review/QA/命令守卫，与 meee2 锚点无≥2 关键词结构重叠）及低星 statusline 仓库，无高度重叠新进入者。"
+      "no_change_reason": "本次 4/4 查询成功；仅新增 larchanka/ppc-code-ai-agent(10 星，PowerPC 终端 agent)，与 meee2 差异化锚点无结构重叠，其余仓库均已在 baseline 中，无显著 star 跃升可比数据。"
     },
     {
       "id": "notion-ai",
@@ -190,7 +190,7 @@
       "last_seen_at": "2026-12-01T16:15:16Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未抓取（hn.algolia.com 等 DNS 不可达），沿用 baseline，无新动态。"
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
     },
     {
       "id": "slack",
@@ -206,7 +206,7 @@
       "last_seen_at": "2026-12-01T16:15:16Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未抓取（hn.algolia.com 等 DNS 不可达），沿用 baseline，无新动态。"
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
     },
     {
       "id": "reflect",
@@ -222,7 +222,7 @@
       "last_seen_at": "2026-12-01T16:15:16Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未抓取（hn.algolia.com 等 DNS 不可达），沿用 baseline，无新动态。"
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
     },
     {
       "id": "raycast",
@@ -238,7 +238,7 @@
       "last_seen_at": "2026-12-01T16:15:16Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未抓取（hn.algolia.com 等 DNS 不可达），沿用 baseline，无新动态。"
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
     },
     {
       "id": "replit",
@@ -254,7 +254,7 @@
       "last_seen_at": "2026-12-01T16:15:16Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未抓取（hn.algolia.com 等 DNS 不可达），沿用 baseline，无新动态。"
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
     },
     {
       "id": "superwhisper",
@@ -270,7 +270,7 @@
       "last_seen_at": "2026-12-01T16:15:16Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未抓取（hn.algolia.com 等 DNS 不可达），沿用 baseline，无新动态。"
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
     }
   ],
   "alerts": []

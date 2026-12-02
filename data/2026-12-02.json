@@ -1,0 +1,277 @@
+{
+  "report_date": "2026-12-02",
+  "generated_at": "2026-12-02T16:14:40Z",
+  "summary": {
+    "total_tracked": 15,
+    "fetched_ok": 3,
+    "fetch_error": 0,
+    "has_changes": 0,
+    "new_alerts": 0,
+    "skipped": 10,
+    "note": "hn.algolia.com、openai.com、raycast.com 等域名需加入会话网络白名单；仅 api.github.com 与 WebSearch 可用。"
+  },
+  "competitors": [
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "orchestrator",
+      "threat": "crit",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: Cursor IDE new features changelog November 2026"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。第三方 havoptic 称 11/06 上线 Realtime voice chat（Agents Window/IDE/web/iOS 与 agent 实时语音通话，Grok Voice）；11/05 Live app build 同前。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。第三方 havoptic 称 11/06 上线 Realtime voice chat（Agents Window/IDE/web/iOS 与 agent 实时语音通话，Grok Voice）；11/05 Live app build 同前。",
+      "last_seen_at": "2026-12-02T16:14:40Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "来源：WebSearch 结果，非官方原文。本次检索未发现 12 月新动态（HN/官方源域名不可达）。"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI / ChatGPT",
+      "category": "orchestrator",
+      "threat": "crit",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "skipped",
+      "fetched_urls": [
+        "WebSearch: OpenAI ChatGPT new features agent workspace November 2026"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。DevDay 2026 recap：ChatGPT Space 取代 Library，团队与 AI agent 在 Pages 中实时共同编辑；Personal dots 可在对话之间持续工作（admin preview 至 11/18）；ChatGPT Work(7/09)。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。DevDay 2026 recap：ChatGPT Space 取代 Library，团队与 AI agent 在 Pages 中实时共同编辑；Personal dots 可在对话之间持续工作（admin preview 至 11/18）；ChatGPT Work(7/09)。",
+      "last_seen_at": "2026-12-01T16:15:16Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf (Codeium)",
+      "category": "orchestrator",
+      "threat": "crit",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "skipped",
+      "fetched_urls": [
+        "WebSearch: Windsurf Devin Desktop changelog new features 2026"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。Devin Desktop 官方 changelog 最新仍为 11/17 (v3.13.4，Agent Command Center tabs)；11/12、11/8 条目基线已覆盖。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。Devin Desktop 官方 changelog 最新仍为 11/17 (v3.13.4，Agent Command Center tabs)；11/12、11/8 条目基线已覆盖。",
+      "last_seen_at": "2026-12-01T16:15:16Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
+    },
+    {
+      "id": "claude-ai",
+      "name": "Claude.ai / Anthropic",
+      "category": "orchestrator",
+      "threat": "crit",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: Anthropic Claude Code new features release late November 2026"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。support.claude.com release notes 摘要：11/12 Claude Meetings（Claude 以可见参与者加入 Google Meet，记笔记并生成 artifact，Team/Enterprise beta）；11/06 Claude Duet（Pro/Max 研究预览，Claude 作为主动 agent 的新 app）；11/17 Desktop release channels；Chat 与 Cowork 共享一个 projects/artifacts 入口。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。Claude Code 近期版本：v2.1.326（Code Mode 支持 agent teams，/rewind 与后台 session 修复）、v2.1.328（11/19，140+ 变更）。官方 changelog 未能直接抓取，各第三方来源版本信息互相不一致。",
+      "last_seen_at": "2026-12-02T16:14:40Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "来源：WebSearch 结果，非官方原文。本次检索未发现 12 月新动态（HN/官方源域名不可达）。"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "category": "orchestrator",
+      "threat": "hi",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "skipped",
+      "fetched_urls": [
+        "WebSearch: GitHub Copilot agent changelog November 2026"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。仍只见 11/16 weekly releases Nov 9 及 10 月底 Universe(Copilot Fusion、Projects)；无 11/17 之后新条目。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。仍只见 11/16 weekly releases Nov 9 及 10 月底 Universe(Copilot Fusion、Projects)；无 11/17 之后新条目。",
+      "last_seen_at": "2026-12-01T16:15:16Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini / AI Studio",
+      "category": "orchestrator",
+      "threat": "hi",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "skipped",
+      "fetched_urls": [
+        "WebSearch: Google Gemini app new features agent November 2026"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。仍未找到 2026-11 Gemini app Drop；可见 10/08 企业版 Gemini agent 预览、11 月 Pixel Drop，基线已覆盖。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。仍未找到 2026-11 Gemini app Drop；可见 10/08 企业版 Gemini agent 预览、11 月 Pixel Drop，基线已覆盖。",
+      "last_seen_at": "2026-12-01T16:15:16Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "category": "workspace",
+      "threat": "hi",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "skipped",
+      "fetched_urls": [
+        "WebSearch: Linear changelog new features agent November 2026"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。11 月仍只见 11/12 BYOK(含 Linear Agent 小修复)与 11/04-05 Mobile Diffs，无新条目。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。11 月仍只见 11/12 BYOK(含 Linear Agent 小修复)与 11/04-05 Mobile Diffs，无新条目。",
+      "last_seen_at": "2026-12-01T16:15:16Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
+    },
+    {
+      "id": "producthunt-ai",
+      "name": "Product Hunt AI 新品雷达",
+      "category": "new_entrant_watch",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "skipped",
+      "fetched_urls": [],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。Product Hunt feed/HN 不可达，且本次未再检索 PH 周报；无可确认的新进入者。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。Product Hunt feed/HN 不可达，且本次未再检索 PH 周报；无可确认的新进入者。",
+      "last_seen_at": "2026-12-01T16:15:16Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
+    },
+    {
+      "id": "github-cc-ecosystem",
+      "name": "GitHub Claude Code 生态雷达",
+      "category": "new_entrant_watch",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "https://api.github.com/search/repositories?q=topic%3Aclaude-code&sort=stars&order=desc&per_page=25",
+        "https://api.github.com/search/repositories?q=claude+code+terminal+minimal+coding&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=claude+code+cockpit+terminal&sort=stars&order=desc&per_page=25",
+        "https://api.github.com/search/repositories?q=claude+code+meta-harness+agent+swarm&sort=stars&order=desc&per_page=20"
+      ],
+      "raw_snapshot": "来源：GitHub 开源仓库，非官方。GitHub API 4/4 成功(各查询仅读取前约 100k 字符)。近期活跃仓库 full_name: morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, DietrichGebert/ponytail, farion1231/cc-switch, stablyai/orca, paperclipai/paperclip, thedotmack/claude-mem, alchaincyf/fanbox, realZillionX/InspireSkill, luojiahai/code-by-wire, Surething-io/cockpit, dotdevdotdev/agentwire-dev, alexjbarnes/cockpit, Innovology/claude-dispatcher, trevormil/TerMinal, martinbon39/agora, itguyvv/CodeCockpit, cosmix/loom, iAmCorey/kooky, c4rl05/agent-race-control, rayngnpc/mkcrew, Sumit4codes/antiroute, alliecatowo/glassy, artengin/claude-starred, IWhitebird/claude-jr, nextlevelbuilder/ui-ux-pro-max-skill, Graphify-Labs/graphify, JuliusBrussee/caveman, Leonxlnx/taste-skill, addyosmani/agent-skills, Panniantong/Agent-Reach, tt-a1i/archify, Egonex-AI/Understand-Anything, heygen-com/hyperframes, ruvnet/RuView, NovusEdge/glowup, Aquaticats/Monochromatic, foolish-dev/teleia, Postmodum37/simple-claude-code-statusline, shehab267/ccbrief, arikechen/ATF, handmux/handmux, wilsen0/moku, nashory/agent-cockpit, wallacemartinss/cc-cockpit, garrytan/gstack, levibe/claude-code-statusline, GaoSSR/best-claude-hud",
+      "content_hash": "来源：GitHub 开源仓库，非官方。GitHub API 4/4 成功(各查询仅读取前约 100k 字符)。近期活跃仓库 full_name: morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, DietrichGebert/ponytail, farion1231/cc-switch, stablyai/orca, paperclipai",
+      "last_seen_at": "2026-12-02T16:14:40Z",
+      "changes": [],
+      "key_findings": [
+        "命中 cockpit/terminal 关键词，推断：macOS 原生，但仅 8 stars，无 menu bar / live link / 人在图内 的原文依据，结构重叠低"
+      ],
+      "no_change_reason": "本次 4/4 查询成功；仅新增 larchanka/ppc-code-ai-agent(10 星，PowerPC 终端 agent)，与 meee2 差异化锚点无结构重叠，其余仓库均已在 baseline 中，无显著 star 跃升可比数据。"
+    },
+    {
+      "id": "notion-ai",
+      "name": "Notion AI",
+      "category": "workspace",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "skipped",
+      "fetched_urls": [],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。未发现 11 月 release；最新仍为 10/19 Agents rebuilt、10/13 v3.8。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。未发现 11 月 release；最新仍为 10/19 Agents rebuilt、10/13 v3.8。",
+      "last_seen_at": "2026-12-01T16:15:16Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "category": "comms",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "skipped",
+      "fetched_urls": [],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。未发现 11 月条目；最新可见 8 月 Feature Drop(Agents 标签页)与 3 月 Slackbot 升级。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。未发现 11 月条目；最新可见 8 月 Feature Drop(Agents 标签页)与 3 月 Slackbot 升级。",
+      "last_seen_at": "2026-12-01T16:15:16Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
+    },
+    {
+      "id": "reflect",
+      "name": "Reflect",
+      "category": "workspace",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "skipped",
+      "fetched_urls": [],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。未发现 2026 年具体 release；App Store 仅 'Fix some bugs'。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。未发现 2026 年具体 release；App Store 仅 'Fix some bugs'。",
+      "last_seen_at": "2026-12-01T16:15:16Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
+    },
+    {
+      "id": "raycast",
+      "name": "Raycast",
+      "category": "peripheral",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "skipped",
+      "fetched_urls": [],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新仍为 v2.13(11/18) Raycast MCP 本地 server；v2.12(11/13)、v2.11(11/4)、iOS v1.5.3(11/6) 基线已覆盖。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。最新仍为 v2.13(11/18) Raycast MCP 本地 server；v2.12(11/13)、v2.11(11/4)、iOS v1.5.3(11/6) 基线已覆盖。",
+      "last_seen_at": "2026-12-01T16:15:16Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "category": "orchestrator",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "skipped",
+      "fetched_urls": [],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。docs.replit.com 11/06 页无可读正文；Releasebot 摘要见 11/06 'Agent 内直接获取支持'、10/30 GPT-6.1 Terra 模型选项，均为功能小项。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。docs.replit.com 11/06 页无可读正文；Releasebot 摘要见 11/06 'Agent 内直接获取支持'、10/30 GPT-6.1 Terra 模型选项，均为功能小项。",
+      "last_seen_at": "2026-12-01T16:15:16Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
+    },
+    {
+      "id": "superwhisper",
+      "name": "Superwhisper",
+      "category": "peripheral",
+      "threat": "lo",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "skipped",
+      "fetched_urls": [],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。未发现 11 月 release；最新仍为 10/15 meetings 独立标签页，官方 changelog 停在 2.15.0(5/29)。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。未发现 11 月 release；最新仍为 10/15 meetings 独立标签页，官方 changelog 停在 2.15.0(5/29)。",
+      "last_seen_at": "2026-12-01T16:15:16Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次 hn.algolia.com / 官方域名在会话网络白名单外无法解析，且未对本竞品做 WebSearch；沿用上次 snapshot，无新动态。"
+    }
+  ],
+  "alerts": []
+}
