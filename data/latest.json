@@ -1,14 +1,14 @@
 {
-  "report_date": "2026-12-04",
-  "generated_at": "2026-12-04T16:14:14Z",
+  "report_date": "2026-12-05",
+  "generated_at": "2026-12-05T16:14:06Z",
   "summary": {
     "total_tracked": 15,
-    "fetched_ok": 8,
+    "fetched_ok": 5,
     "fetch_error": 0,
-    "has_changes": 1,
+    "has_changes": 0,
     "new_alerts": 0,
-    "skipped": 7,
-    "note": "hn.algolia.com、openai.com 等域名不在会话网络白名单；仅 api.github.com 与 WebSearch 可用。md/lo 竞品（含 Product Hunt）本次跳过。"
+    "skipped": 10,
+    "note": "hn.algolia.com、openai.com、producthunt.com 不在会话网络白名单；仅 api.github.com 与 WebSearch 可用。crit 竞品经 WebSearch 复查，其余跳过。"
   },
   "competitors": [
     {
@@ -24,10 +24,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次检索未见 12 月条目，最新仍为第三方列出的 2026.11.06。",
       "content_hash": "来源：WebSearch 结果，非官方原文。本次检索未见 12 月条目，最新仍为第三方列出的 2026.11.06。",
-      "last_seen_at": "2026-12-04T16:14:14Z",
+      "last_seen_at": "2026-12-05T16:14:06Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次检索未发现 12 月新动态（官方源域名不可达）。"
+      "no_change_reason": "本次检索未发现 12 月新动态（官方源域名不可达，仅 WebSearch）。"
     },
     {
       "id": "openai",
@@ -42,10 +42,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。仅见 4/22 workspace agents（Codex 驱动），无 12 月新条目。",
       "content_hash": "来源：WebSearch 结果，非官方原文。仅见 4/22 workspace agents（Codex 驱动），无 12 月新条目。",
-      "last_seen_at": "2026-12-04T16:14:14Z",
+      "last_seen_at": "2026-12-05T16:14:06Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次检索未发现 12 月新动态。"
+      "no_change_reason": "本次检索未发现 12 月新动态（官方源域名不可达，仅 WebSearch）。"
     },
     {
       "id": "windsurf",
@@ -53,28 +53,17 @@
       "category": "orchestrator",
       "threat": "crit",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
         "WebSearch: windsurf"
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。官方 Devin Desktop next-builds changelog 列 12/02 条目：管理员可用 “Browser tab” 团队设置限制内置浏览器/Preview 至批准站点。",
       "content_hash": "来源：WebSearch 结果，非官方原文。官方 Devin Desktop next-builds changelog 列 12/02 条目：管理员可用 “Browser tab” 团队设置限制内置浏览器/Preview 至批准站点。",
-      "last_seen_at": "2026-12-04T16:14:14Z",
-      "changes": [
-        {
-          "type": "new_feature",
-          "description": "Devin Desktop next 通道新增管理员限制内置浏览器的团队设置",
-          "evidence": "「Administrators can now limit the in-app browser and the Preview tab to approved sites」",
-          "source_url": "https://docs.devin.ai/desktop/changelog-next",
-          "meee2_relevance": null,
-          "threat_signal": false
-        }
-      ],
-      "key_findings": [
-        "企业管控类小更新；推断：未触碰 meee2 差异化锚点。"
-      ],
-      "no_change_reason": null
+      "last_seen_at": "2026-12-05T16:14:06Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次检索未发现 12 月新动态（官方源域名不可达，仅 WebSearch）。"
     },
     {
       "id": "claude-ai",
@@ -89,10 +78,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次检索未发现 12 月新条目，最新可见 2026 年中 what's new 周报。",
       "content_hash": "来源：WebSearch 结果，非官方原文。本次检索未发现 12 月新条目，最新可见 2026 年中 what's new 周报。",
-      "last_seen_at": "2026-12-04T16:14:14Z",
+      "last_seen_at": "2026-12-05T16:14:06Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次检索未发现 12 月新动态。"
+      "no_change_reason": "本次检索未发现 12 月新动态（官方源域名不可达，仅 WebSearch）。"
     },
     {
       "id": "github-copilot",
@@ -101,7 +90,7 @@
       "threat": "hi",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
+      "fetch_status": "skipped",
       "fetched_urls": [
         "WebSearch: github-copilot"
       ],
@@ -110,7 +99,7 @@
       "last_seen_at": "2026-12-04T16:14:14Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次检索未发现 12 月新动态。"
+      "no_change_reason": "本次未抓取（源域名不在网络白名单），沿用基线。"
     },
     {
       "id": "gemini",
@@ -119,7 +108,7 @@
       "threat": "hi",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
+      "fetch_status": "skipped",
       "fetched_urls": [
         "WebSearch: gemini"
       ],
@@ -128,7 +117,7 @@
       "last_seen_at": "2026-12-04T16:14:14Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次检索未发现 12 月新动态。"
+      "no_change_reason": "本次未抓取（源域名不在网络白名单），沿用基线。"
     },
     {
       "id": "linear",
@@ -137,7 +126,7 @@
       "threat": "hi",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
+      "fetch_status": "skipped",
       "fetched_urls": [
         "WebSearch: linear"
       ],
@@ -146,7 +135,7 @@
       "last_seen_at": "2026-12-04T16:14:14Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次检索未发现 12 月新动态。"
+      "no_change_reason": "本次未抓取（源域名不在网络白名单），沿用基线。"
     },
     {
       "id": "producthunt-ai",
@@ -162,7 +151,7 @@
       "last_seen_at": "2026-12-04T16:14:14Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新检索（网络白名单限制，仅 GitHub API 与 WebSearch 可用）；沿用上次结论。"
+      "no_change_reason": "本次未抓取（源域名不在网络白名单），沿用基线。"
     },
     {
       "id": "github-cc-ecosystem",
@@ -180,10 +169,10 @@
       ],
       "raw_snapshot": "来源：GitHub 开源仓库，非官方。API 4/4 成功。与基线 full_name 去重后，本次无新增近期活跃仓库；raw_snapshot_full_names 沿用基线。",
       "content_hash": "来源：GitHub 开源仓库，非官方。API 4/4 成功。与基线 full_name 去重后，本次无新增近期活跃仓库；raw_snapshot_full_names 沿用基线。",
-      "last_seen_at": "2026-12-04T16:14:14Z",
+      "last_seen_at": "2026-12-05T16:14:06Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "今日 4 个查询返回的仓库均已在基线出现，无新增命中者。",
+      "no_change_reason": "4 个查询均成功；新出现的 alfred-tui、rurutia、MetaAi、ruflo 副本等均为非近期活跃/低星仓库，按过滤规则跳过；其余均已在基线。",
       "raw_snapshot_full_names": [
         "Aquaticats/Monochromatic",
         "DietrichGebert/ponytail",
@@ -260,7 +249,7 @@
       "last_seen_at": "2026-12-04T16:14:14Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新检索（网络白名单限制，仅 GitHub API 与 WebSearch 可用）；沿用上次结论。"
+      "no_change_reason": "本次未抓取（源域名不在网络白名单），沿用基线。"
     },
     {
       "id": "slack",
@@ -276,7 +265,7 @@
       "last_seen_at": "2026-12-04T16:14:14Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新检索（网络白名单限制，仅 GitHub API 与 WebSearch 可用）；沿用上次结论。"
+      "no_change_reason": "本次未抓取（源域名不在网络白名单），沿用基线。"
     },
     {
       "id": "reflect",
@@ -292,7 +281,7 @@
       "last_seen_at": "2026-12-04T16:14:14Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新检索（网络白名单限制，仅 GitHub API 与 WebSearch 可用）；沿用上次结论。"
+      "no_change_reason": "本次未抓取（源域名不在网络白名单），沿用基线。"
     },
     {
       "id": "raycast",
@@ -308,7 +297,7 @@
       "last_seen_at": "2026-12-04T16:14:14Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新检索（网络白名单限制，仅 GitHub API 与 WebSearch 可用）；沿用上次结论。"
+      "no_change_reason": "本次未抓取（源域名不在网络白名单），沿用基线。"
     },
     {
       "id": "replit",
@@ -324,7 +313,7 @@
       "last_seen_at": "2026-12-04T16:14:14Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新检索（网络白名单限制，仅 GitHub API 与 WebSearch 可用）；沿用上次结论。"
+      "no_change_reason": "本次未抓取（源域名不在网络白名单），沿用基线。"
     },
     {
       "id": "superwhisper",
@@ -340,7 +329,7 @@
       "last_seen_at": "2026-12-04T16:14:14Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新检索（网络白名单限制，仅 GitHub API 与 WebSearch 可用）；沿用上次结论。"
+      "no_change_reason": "本次未抓取（源域名不在网络白名单），沿用基线。"
     }
   ],
   "alerts": []
