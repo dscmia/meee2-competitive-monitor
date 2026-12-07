@@ -1,14 +1,14 @@
 {
-  "report_date": "2026-12-06",
-  "generated_at": "2026-12-06T16:14:42Z",
+  "report_date": "2026-12-07",
+  "generated_at": "2026-12-07T16:14:18Z",
   "summary": {
     "total_tracked": 15,
     "fetched_ok": 15,
     "fetch_error": 0,
-    "has_changes": 5,
+    "has_changes": 2,
     "new_alerts": 0,
     "skipped": 0,
-    "note": "hn.algolia.com、openai.com、raycast.com、producthunt.com 等域名不在会话网络白名单，仅 api.github.com 与 WebSearch 可用；除 GitHub 源外均走 WebSearch 兜底，来源均为非官方。GitHub 各查询响应被截断，仅读到前 17–18 条。"
+    "note": "hn.algolia.com、openai.com、raycast.com、producthunt.com 等域名不在会话网络白名单（需在 session network settings 放行）；仅 api.github.com 与 WebSearch 可用，除 GitHub 源外均为 WebSearch 兜底，来源非官方。GitHub 响应被截断，仅读到前 17-18 条。"
   },
   "competitors": [
     {
@@ -24,10 +24,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次检索未见 12 月条目；仅见 Cursor 3.0 Agents Window 等已知内容。",
       "content_hash": "来源：WebSearch 结果，非官方原文。本次检索未见 12 月条目；仅见 Cursor 3.0 Agents Window 等已知内容。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
+      "last_seen_at": "2026-12-07T16:14:18Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 未见 12 月新条目，仅返回无日期的既有 changelog 页面"
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
     },
     {
       "id": "openai",
@@ -42,10 +42,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。仅见 4/22 workspace agents，无 12 月新条目。",
       "content_hash": "来源：WebSearch 结果，非官方原文。仅见 4/22 workspace agents，无 12 月新条目。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
+      "last_seen_at": "2026-12-07T16:14:18Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 未见 12 月新条目"
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
     },
     {
       "id": "windsurf",
@@ -60,10 +60,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。官方 changelog 无 12 月新条目；第三方列 v3.13.4(11/17) 与 v3.14.30833(11/20)，基线已含 12/02 next-builds 条目。",
       "content_hash": "来源：WebSearch 结果，非官方原文。官方 changelog 无 12 月新条目；第三方列 v3.13.4(11/17) 与 v3.14.30833(11/20)，基线已含 12/02 next-builds 条目。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
+      "last_seen_at": "2026-12-07T16:14:18Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次检索无超出基线的新内容"
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
     },
     {
       "id": "claude-ai",
@@ -71,28 +71,17 @@
       "category": "orchestrator",
       "threat": "crit",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
         "WebSearch: claude-ai"
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。第三方称 Claude Code 2.1.334 于 12/1 发布，Releasebot 列 2.1.335；无官方 12 月公告。",
       "content_hash": "来源：WebSearch 结果，非官方原文。第三方称 Claude Code 2.1.334 于 12/1 发布，Releasebot 列 2.1.335；无官方 12 月公告。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
-      "changes": [
-        {
-          "type": "other",
-          "description": "第三方报道 Claude Code 2.1.334/2.1.335 近期发布",
-          "evidence": "「Claude Code 2.1.334 shipped on December 1, 2026」（WebSearch 摘要，第三方转述）",
-          "source_url": "https://claudekit.io/en/updates/claude-code-2-1-334/",
-          "meee2_relevance": null,
-          "threat_signal": false
-        }
-      ],
-      "key_findings": [
-        "推断：仅为版本迭代，无触碰差异化锚点的原文依据；来源为第三方，未经官方确认"
-      ],
-      "no_change_reason": null
+      "last_seen_at": "2026-12-07T16:14:18Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
     },
     {
       "id": "github-copilot",
@@ -107,10 +96,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新仍为 10 月 weekly releases，无 12 月条目。",
       "content_hash": "来源：WebSearch 结果，非官方原文。最新仍为 10 月 weekly releases，无 12 月条目。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
+      "last_seen_at": "2026-12-07T16:14:18Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 未见 12 月新条目"
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
     },
     {
       "id": "gemini",
@@ -125,10 +114,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。仅见 5 月 I/O Antigravity 2.0 等已知内容，无 12 月条目。",
       "content_hash": "来源：WebSearch 结果，非官方原文。仅见 5 月 I/O Antigravity 2.0 等已知内容，无 12 月条目。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
+      "last_seen_at": "2026-12-07T16:14:18Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 未见 12 月新条目"
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
     },
     {
       "id": "linear",
@@ -136,17 +125,28 @@
       "category": "workspace",
       "threat": "hi",
       "threat_changed": false,
-      "has_changes": false,
+      "has_changes": true,
       "fetch_status": "ok",
       "fetched_urls": [
         "WebSearch: linear"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新仍为 11/12 BYOK、11/05 Mobile Diffs，无 12 月条目。",
-      "content_hash": "来源：WebSearch 结果，非官方原文。最新仍为 11/12 BYOK、11/05 Mobile Diffs，无 12 月条目。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
-      "changes": [],
-      "key_findings": [],
-      "no_change_reason": "WebSearch 未见 12 月新条目"
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新为 12/3 Linear Documents（文档工作区，与 plans/projects/agents 并列）及 Linear MCP 可限定到特定团队；11/12 BYOK。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。最新为 12/3 Linear Documents（文档工作区，与 plans/projects/agents 并列）及 Linear MCP 可限定到特定团队；11/12 BYOK。",
+      "last_seen_at": "2026-12-07T16:14:18Z",
+      "changes": [
+        {
+          "type": "new_feature",
+          "description": "Linear 新增 Documents，并允许将 MCP 连接限定到特定团队",
+          "evidence": "「write and share knowledge directly in the context of your plans, projects, and agents」",
+          "source_url": "https://linear.app/changelog",
+          "meee2_relevance": null,
+          "threat_signal": false
+        }
+      ],
+      "key_findings": [
+        "12/3 Linear Documents：文档与 agents/projects 同处一个 workspace（推断：workspace 范式延伸，但未触及 session 同构或 live link，无锚点命中）"
+      ],
+      "no_change_reason": null
     },
     {
       "id": "producthunt-ai",
@@ -154,34 +154,15 @@
       "category": "new_entrant_watch",
       "threat": "md",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。Product Hunt feed 与 HN 不可达；检索得到 Ambiguous Workspace、NapsixB2B 两款 agent workspace 新品，发布日期未确认。",
-      "content_hash": "来源：WebSearch 结果，非官方原文。Product Hunt feed 与 HN 不可达；检索得到 Ambiguous Workspace、NapsixB2B 两款 agent workspace 新品，发布日期未确认。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
-      "changes": [
-        {
-          "type": "other",
-          "description": "new_entrant：Ambiguous Workspace（命中 agent、workspace 等关键词），建议下次加入 sources.json 观察",
-          "evidence": "「work flows between your team and agents」（WebSearch 摘要）",
-          "source_url": "https://producthunt.com/products/ambiguous-workspace",
-          "meee2_relevance": "锚点1（团队与 agent 同一 workspace），仅为弱信号",
-          "threat_signal": false
-        },
-        {
-          "type": "other",
-          "description": "new_entrant：NapsixB2B，agent 带权限与审批暂停机制",
-          "evidence": "「one workspace for your team, tools and AI agents」（WebSearch 摘要）",
-          "source_url": "https://www.producthunt.com/products/napsixb2b?launch=napsixb2b",
-          "meee2_relevance": "锚点1（弱信号）",
-          "threat_signal": false
-        }
-      ],
-      "key_findings": [
-        "推断：两者均为 B2B 办公套件形态的 agent workspace，与 meee2 的 session 同构/菜单栏范式差异大；发布日期未确认，不确定是否为本期新品"
-      ],
-      "no_change_reason": null
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。HN/Product Hunt feed 不可达；检索见 Ambiguous Workspace、Agently、Metir AI、Kollab（均无日期，无法确认为本月上新）。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。HN/Product Hunt feed 不可达；检索见 Ambiguous Workspace、Agently、Metir AI、Kollab（均无日期，无法确认为本月上新）。",
+      "last_seen_at": "2026-12-07T16:14:18Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "今日无可确认日期的新品；未见与 meee2 高度重叠者"
     },
     {
       "id": "github-cc-ecosystem",
@@ -189,7 +170,7 @@
       "category": "new_entrant_watch",
       "threat": "md",
       "threat_changed": false,
-      "has_changes": false,
+      "has_changes": true,
       "fetch_status": "ok",
       "fetched_urls": [
         "https://api.github.com/search/repositories?q=topic%3Aclaude-code&sort=stars&order=desc&per_page=25",
@@ -197,12 +178,32 @@
         "https://api.github.com/search/repositories?q=claude+code+cockpit+terminal&sort=stars&order=desc&per_page=25",
         "https://api.github.com/search/repositories?q=claude+code+meta-harness+agent+swarm&sort=stars&order=desc&per_page=20"
       ],
-      "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。API 4/4 成功，每个查询仅读到前 17–18 条（响应被截断）。",
-      "content_hash": "来源：GitHub 开源仓库，非官方原文。API 4/4 成功，每个查询仅读到前 17–18 条（响应被截断）。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
-      "changes": [],
-      "key_findings": [],
-      "no_change_reason": "4/4 查询成功；与基线 full_name 去重后，未读到近期活跃（pushed 30 天内或 created 60 天内）的新仓库；未读到的尾部条目无法核对",
+      "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。API 4/4 成功，各查询响应被截断（17-18 条）。本次 full_name: morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, stablyai/orca, farion1231/cc-switch, paperclipai/paperclip, thedotmack/claude-mem, kounetsuman/zashiki, handmux/handmux, Innovology/claude-dispatcher, cosmix/loom, iAmCorey/kooky, martinbon39/agora, alchaincyf/fanbox, larchanka/ppc-code-ai-agent, IWhitebird/claude-jr",
+      "content_hash": "来源：GitHub 开源仓库，非官方原文。API 4/4 成功，各查询响应被截断（17-18 条）。本次 full_name: morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, stablyai/orca, farion1231/cc-switch, paperclipai/paperclip, thedotmack/claude-mem,",
+      "last_seen_at": "2026-12-07T16:14:18Z",
+      "changes": [
+        {
+          "type": "new_entrant",
+          "description": "kounetsuman/zashiki：监视 Claude Code sessions 并标出等待用户的那个（建议关注，未入 sources.json）",
+          "evidence": "「macOS app that watches Claude Code sessions and flags the one waiting on you」",
+          "source_url": "https://api.github.com/search/repositories?q=claude+code+cockpit+terminal&sort=stars&order=desc&per_page=25",
+          "meee2_relevance": "锚点5 Peripheral 层（macOS、session 注意力提示）；4 stars，pushed 2026-12-07",
+          "threat_signal": false
+        },
+        {
+          "type": "new_entrant",
+          "description": "Innovology/claude-dispatcher：跨 repo 的 Claude Code session 终端 cockpit",
+          "evidence": "「Terminal cockpit for a fleet of Claude Code sessions across repos」",
+          "source_url": "https://api.github.com/search/repositories?q=claude+code+cockpit+terminal&sort=stars&order=desc&per_page=25",
+          "meee2_relevance": "锚点1 部分（多 session 管理，但未见人=慢 session 同协议）；13 stars",
+          "threat_signal": false
+        }
+      ],
+      "key_findings": [
+        "baseline 未保存 full_name 列表，本次无法严格去重；仅列出与锚点有结构相关者，其余 star 极高仓库（如 morluto/rea、affaan-m/ECC）与 meee2 无明显重叠",
+        "推断：Claude Code cockpit/session 监视类小项目持续涌现，目前均为低星"
+      ],
+      "no_change_reason": null,
       "raw_snapshot_full_names": [
         "Aquaticats/Monochromatic",
         "DietrichGebert/ponytail",
@@ -276,10 +277,10 @@
       "fetched_urls": [],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新仍为 10/19 Agents rebuilt、10/13 v3.8，无 12 月条目。",
       "content_hash": "来源：WebSearch 结果，非官方原文。最新仍为 10/19 Agents rebuilt、10/13 v3.8，无 12 月条目。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
+      "last_seen_at": "2026-12-07T16:14:18Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 未见新 release"
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
     },
     {
       "id": "slack",
@@ -287,26 +288,15 @@
       "category": "comms",
       "threat": "md",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新为 11 月 Feature Drop：Slack Code、Home 侧栏 Agent Sessions 标签页、Slack Code API 让自定义 agent 加入 code channel、Workflow Builder 的 AI 内容人工审核步骤。",
       "content_hash": "来源：WebSearch 结果，非官方原文。最新为 11 月 Feature Drop：Slack Code、Home 侧栏 Agent Sessions 标签页、Slack Code API 让自定义 agent 加入 code channel、Workflow Builder 的 AI 内容人工审核步骤。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
-      "changes": [
-        {
-          "type": "new_feature",
-          "description": "Slack 11 月 Feature Drop：Slack Code 让 agent 与人同处 code channel，并新增 Agent Sessions 标签页",
-          "evidence": "「Agents and teammates work together in code channels」（WebSearch 摘要）",
-          "source_url": "https://slack.com/blog/news/slack-feature-drop-november2026",
-          "meee2_relevance": "锚点1（人与 agent 在同一协议/同一图内）",
-          "threat_signal": true
-        }
-      ],
-      "key_findings": [
-        "推断：Slack 正把 agent 作为 channel 内的 session 参与者，并提供 API 接入任意自定义 agent，向「人在 agent 图内」靠拢；但范式仍是聊天 channel，且无菜单栏/live link 的原文依据，威胁等级维持 md"
-      ],
-      "no_change_reason": null
+      "last_seen_at": "2026-12-07T16:14:18Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
     },
     {
       "id": "reflect",
@@ -319,10 +309,10 @@
       "fetched_urls": [],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。无明确 2026 年日期的新 release；App Store 仅 \"Fix some bugs\"。",
       "content_hash": "来源：WebSearch 结果，非官方原文。无明确 2026 年日期的新 release；App Store 仅 \"Fix some bugs\"。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
+      "last_seen_at": "2026-12-07T16:14:18Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 未见新 release"
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
     },
     {
       "id": "raycast",
@@ -330,26 +320,15 @@
       "category": "peripheral",
       "threat": "md",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新为 v2.15(12/3)：Stock Tracker 并入 Calculator、新用户 Team 引导步骤、Changelog 扩展、AI Usage 菜单栏项新增 Upgrade Plan / Top Up Credits；v2.14 为 Raycast MCP 本地 server（日期 11/25 或 11/27 来源不一）。",
       "content_hash": "来源：WebSearch 结果，非官方原文。最新为 v2.15(12/3)：Stock Tracker 并入 Calculator、新用户 Team 引导步骤、Changelog 扩展、AI Usage 菜单栏项新增 Upgrade Plan / Top Up Credits；v2.14 为 Raycast MCP 本地 server（日期 11/25 或 11/27 来源不一）。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
-      "changes": [
-        {
-          "type": "new_feature",
-          "description": "Raycast v2.15 (12/3) 发布，新增 Changelog 扩展、Team 引导步骤与 AI Usage 菜单栏充值入口",
-          "evidence": "「Added Changelog, so your agent can read Raycast's release notes」（WebSearch 摘要）",
-          "source_url": "https://www.raycast.com/changelog",
-          "meee2_relevance": null,
-          "threat_signal": false
-        }
-      ],
-      "key_findings": [
-        "推断：新增内容偏变现与团队获客（Team 步骤、Top Up Credits），未见 session / live link 相关原文依据"
-      ],
-      "no_change_reason": null
+      "last_seen_at": "2026-12-07T16:14:18Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
     },
     {
       "id": "replit",
@@ -362,10 +341,10 @@
       "fetched_urls": [],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。docs.replit.com 索引最新为 9 月条目，无 12 月条目。",
       "content_hash": "来源：WebSearch 结果，非官方原文。docs.replit.com 索引最新为 9 月条目，无 12 月条目。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
+      "last_seen_at": "2026-12-07T16:14:18Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 未见新条目"
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
     },
     {
       "id": "superwhisper",
@@ -373,26 +352,15 @@
       "category": "peripheral",
       "threat": "lo",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新为 3.5.0(11/27)新 Home 与快捷键修复；3.4.0(11/19)双击快捷键、Shortcuts 标签页、Send 快捷键、S1 英文实时；11/3 登陆 Linux；7/16 CLI 与 MCP 集成。",
       "content_hash": "来源：WebSearch 结果，非官方原文。最新为 3.5.0(11/27)新 Home 与快捷键修复；3.4.0(11/19)双击快捷键、Shortcuts 标签页、Send 快捷键、S1 英文实时；11/3 登陆 Linux；7/16 CLI 与 MCP 集成。",
-      "last_seen_at": "2026-12-06T16:14:42Z",
-      "changes": [
-        {
-          "type": "new_feature",
-          "description": "Superwhisper 3.4.0/3.5.0 发布（基线仅记录到 10/15）",
-          "evidence": "「Double-tap shortcuts, a new Shortcuts tab, and an all-new Send shortcut」（WebSearch 摘要）",
-          "source_url": "https://superwhisper.com/changelog",
-          "meee2_relevance": null,
-          "threat_signal": false
-        }
-      ],
-      "key_findings": [
-        "推断：Send 快捷键与 CLI/MCP（7/16）显示其在把语音输入接入其他工具，但未见 session 同构或 live link 的原文依据，维持 lo"
-      ],
-      "no_change_reason": null
+      "last_seen_at": "2026-12-07T16:14:18Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
     }
   ],
   "alerts": []
