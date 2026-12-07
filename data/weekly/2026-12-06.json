@@ -1,0 +1,26 @@
+{
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "generated_at": "2026-12-07T09:00:00Z",
+  "narrative": "本周无威胁等级变动（threat_changed 全周为 false），无新增 alerts。最值得注意的一条是 Slack（12-06）：其 11 月 Feature Drop 称「Agents and teammates work together in code channels」并新增 Agent Sessions 标签页，日报标记为 threat_signal。推断：这是人与 agent 在同一空间协作的向 meee2 锚点 1 靠近的信号，但本周抓取只有 WebSearch 摘要，未见其是否具备同构 session 协议或跨工具 live link，不足以支撑升级为 hi。推断：Product Hunt 雷达（12-06）命中 Ambiguous Workspace、NapsixB2B 两个新入场者，GitHub 雷达（12-03）命中 agent-cockpit、zashiki 两个多 session 驾驶舱类小仓库（均 ★3），都属弱信号。整体上 crit 四家（Cursor、OpenAI、Windsurf、Claude.ai）本周仅有第三方转述的版本更新，无结构性重叠的新证据；另需注意本周多数日报因域名不在网络白名单只能靠 WebSearch 兜底，证据质量偏低。",
+  "recommendations": [
+    {
+      "headline": "跟进 Slack Agent Sessions，核实其是否触及「人=慢 session」协议",
+      "detail": "日报仅有搜索摘要，无法判断 Agent Sessions 是普通会话列表还是人与 agent 同构的协议。建议下次日报直接抓取 Slack 官方 Feature Drop 页面原文，并对照锚点 1 与锚点 2 逐项核对，再决定是否上调威胁等级。",
+      "priority": "md",
+      "basis": "依据：Slack 2026-12-06 的 new_feature（Slack Code / Agent Sessions，threat_signal: true）"
+    },
+    {
+      "headline": "修复 routine 网络白名单，恢复一手抓取",
+      "detail": "本周 7 天日报均记录 hn.algolia.com、openai.com、raycast.com、producthunt.com 等不可达，crit/md 竞品只能走第三方转述，违背 testimony 原则的取证质量。建议在环境网络设置中放行这些域名。",
+      "priority": "hi",
+      "basis": "依据：2026-11-30 至 2026-12-06 各日报 summary.note 中的域名不可达记录"
+    },
+    {
+      "headline": "评估将 agent-cockpit、zashiki 加入 sources.json 观察",
+      "detail": "两者均以多 session 驾驶舱为定位，与 meee2 的 agent 图 / peripheral 层部分相关，但目前仅 ★3。纳入观察成本低，可观察其是否向跨工具 live link 延伸。",
+      "priority": "lo",
+      "basis": "依据：GitHub Claude Code 生态雷达 2026-12-03 的两条 new repo 变化"
+    }
+  ]
+}
