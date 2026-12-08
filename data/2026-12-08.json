@@ -1,0 +1,350 @@
+{
+  "report_date": "2026-12-08",
+  "generated_at": "2026-12-08T16:14:17Z",
+  "summary": {
+    "total_tracked": 15,
+    "fetched_ok": 15,
+    "fetch_error": 0,
+    "has_changes": 0,
+    "new_alerts": 0,
+    "skipped": 0,
+    "note": "hn.algolia.com、openai.com 等域名不在会话网络白名单（getaddrinfo ENOTFOUND，需在 session network settings 放行）；仅 api.github.com 与 WebSearch 可用，除 GitHub 源外均为 WebSearch 兜底，来源非官方。GitHub 响应被截断，仅读前 17-18 条。"
+  },
+  "competitors": [
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "orchestrator",
+      "threat": "crit",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: cursor"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次检索未见 12 月条目；仅见 Cursor 3.0 Agents Window 等已知内容。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。本次检索未见 12 月条目；仅见 Cursor 3.0 Agents Window 等已知内容。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目；仅见 Cursor 3.0 Agents Window 等已知内容）"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI / ChatGPT",
+      "category": "orchestrator",
+      "threat": "crit",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: openai"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。仅见 4/22 workspace agents，无 12 月新条目。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。仅见 4/22 workspace agents，无 12 月新条目。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，仅见 4/22 workspace agents，无 12 月新条目）"
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf (Codeium)",
+      "category": "orchestrator",
+      "threat": "crit",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: windsurf"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。官方 changelog 无 12 月新条目；第三方列 v3.13.4(11/17) 与 v3.14.30833(11/20)，基线已含 12/02 next-builds 条目。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。官方 changelog 无 12 月新条目；第三方列 v3.13.4(11/17) 与 v3.14.30833(11/20)，基线已含 12/02 next-builds 条目。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无 12 月新条目）"
+    },
+    {
+      "id": "claude-ai",
+      "name": "Claude.ai / Anthropic",
+      "category": "orchestrator",
+      "threat": "crit",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: claude-ai"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。第三方称 Claude Code 2.1.334 于 12/1 发布，Releasebot 列 2.1.335；无官方 12 月公告。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。第三方称 Claude Code 2.1.334 于 12/1 发布，Releasebot 列 2.1.335；无官方 12 月公告。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，仅见第三方称 Claude Code 2.1.334 于 12/1 发布，与上次报告一致）"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "category": "orchestrator",
+      "threat": "hi",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: github-copilot"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新仍为 10 月 weekly releases，无 12 月条目。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。最新仍为 10 月 weekly releases，无 12 月条目。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，最新仍为 10 月底 VS Code Agent Host，无 12 月条目）"
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini / AI Studio",
+      "category": "orchestrator",
+      "threat": "hi",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: gemini"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。仅见 5 月 I/O Antigravity 2.0 等已知内容，无 12 月条目。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。仅见 5 月 I/O Antigravity 2.0 等已知内容，无 12 月条目。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，仅见 I/O 2026 已知内容，无 12 月条目）"
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "category": "workspace",
+      "threat": "hi",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: linear"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新为 12/3 Linear Documents（文档工作区，与 plans/projects/agents 并列）及 Linear MCP 可限定到特定团队；11/12 BYOK。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。最新为 12/3 Linear Documents（文档工作区，与 plans/projects/agents 并列）及 Linear MCP 可限定到特定团队；11/12 BYOK。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，最新为 11/12 BYOK，无 12 月条目（上次报告 12/3 Documents 本次未再检索到））"
+    },
+    {
+      "id": "producthunt-ai",
+      "name": "Product Hunt AI 新品雷达",
+      "category": "new_entrant_watch",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: producthunt-ai"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。HN/Product Hunt feed 不可达；检索见 Ambiguous Workspace、Agently、Metir AI、Kollab（均无日期，无法确认为本月上新）。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。HN/Product Hunt feed 不可达；检索见 Ambiguous Workspace、Agently、Metir AI、Kollab（均无日期，无法确认为本月上新）。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（今日无可确认日期的新品；Ambiguous Workspace、Agently 已在上次报告出现，无与 meee2 高度重叠的新条目）"
+    },
+    {
+      "id": "github-cc-ecosystem",
+      "name": "GitHub Claude Code 生态雷达",
+      "category": "new_entrant_watch",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "https://api.github.com/search/repositories?q=topic%3Aclaude-code&sort=stars&order=desc&per_page=25",
+        "https://api.github.com/search/repositories?q=claude+code+terminal+minimal+coding&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=claude+code+cockpit+terminal&sort=stars&order=desc&per_page=25",
+        "https://api.github.com/search/repositories?q=claude+code+meta-harness+agent+swarm&sort=stars&order=desc&per_page=20"
+      ],
+      "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。API 4/4 成功，各查询响应被截断（17-18 条）。本次 full_name: morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, stablyai/orca, farion1231/cc-switch, paperclipai/paperclip, thedotmack/claude-mem, kounetsuman/zashiki, handmux/handmux, Innovology/claude-dispatcher, cosmix/loom, iAmCorey/kooky, martinbon39/agora, alchaincyf/fanbox, larchanka/ppc-code-ai-agent, IWhitebird/claude-jr",
+      "content_hash": "来源：GitHub 开源仓库，非官方原文。API 4/4 成功，各查询响应被截断（17-18 条）。本次 full_name: morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, stablyai/orca, farion1231/cc-switch, paperclipai/paperclip, thedotmack/claude-mem,",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（今日抓取的仓库 full_name 均已在 baseline raw_snapshot_full_names 中，无新仓库；API 响应被截断仅读前 17-18 条）",
+      "raw_snapshot_full_names": [
+        "Aquaticats/Monochromatic",
+        "DietrichGebert/ponytail",
+        "Egonex-AI/Understand-Anything",
+        "GaoSSR/best-claude-hud",
+        "Graphify-Labs/graphify",
+        "IWhitebird/claude-jr",
+        "Innovology/claude-dispatcher",
+        "JuliusBrussee/caveman",
+        "Leonxlnx/taste-skill",
+        "NousResearch/hermes-agent",
+        "NovusEdge/glowup",
+        "Panniantong/Agent-Reach",
+        "Postmodum37/simple-claude-code-statusline",
+        "Sumit4codes/antiroute",
+        "Surething-io/cockpit",
+        "addyosmani/agent-skills",
+        "affaan-m/ECC",
+        "alchaincyf/fanbox",
+        "alexjbarnes/cockpit",
+        "alliecatowo/glassy",
+        "arikechen/ATF",
+        "artengin/claude-starred",
+        "c4rl05/agent-race-control",
+        "career-ops-hq/career-ops",
+        "cheaper-inference/OmniRoute",
+        "cosmix/loom",
+        "dotdevdotdev/agentwire-dev",
+        "emanuelrechsteiner/claude-rcode",
+        "farion1231/cc-switch",
+        "foolish-dev/teleia",
+        "garrytan/gstack",
+        "handmux/handmux",
+        "headroomlabs-ai/headroom",
+        "heygen-com/hyperframes",
+        "iAmCorey/kooky",
+        "itguyvv/CodeCockpit",
+        "kounetsuman/zashiki",
+        "larchanka/ppc-code-ai-agent",
+        "levibe/claude-code-statusline",
+        "luojiahai/code-by-wire",
+        "martinbon39/agora",
+        "morluto/rea",
+        "nashory/agent-cockpit",
+        "nextlevelbuilder/ui-ux-pro-max-skill",
+        "paperclipai/paperclip",
+        "pedro-rodiguero/agent-cockpit",
+        "pingdotgg/t3code",
+        "rayngnpc/mkcrew",
+        "realZillionX/InspireSkill",
+        "rtk-ai/rtk",
+        "ruvnet/RuView",
+        "ruvnet/ruflo",
+        "shehab267/ccbrief",
+        "stablyai/orca",
+        "thedotmack/claude-mem",
+        "trevormil/TerMinal",
+        "tt-a1i/archify",
+        "wallacemartinss/cc-cockpit",
+        "wilsen0/moku"
+      ]
+    },
+    {
+      "id": "notion-ai",
+      "name": "Notion AI",
+      "category": "workspace",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: notion-ai"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新仍为 10/19 Agents rebuilt、10/13 v3.8，无 12 月条目。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。最新仍为 10/19 Agents rebuilt、10/13 v3.8，无 12 月条目。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，最新仍为 10/19 Agents rebuilt，无 12 月条目）"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "category": "comms",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: slack"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新为 11 月 Feature Drop：Slack Code、Home 侧栏 Agent Sessions 标签页、Slack Code API 让自定义 agent 加入 code channel、Workflow Builder 的 AI 内容人工审核步骤。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。最新为 11 月 Feature Drop：Slack Code、Home 侧栏 Agent Sessions 标签页、Slack Code API 让自定义 agent 加入 code channel、Workflow Builder 的 AI 内容人工审核步骤。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，最新为 8 月 Feature Drop，无 12 月条目）"
+    },
+    {
+      "id": "reflect",
+      "name": "Reflect",
+      "category": "workspace",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: reflect"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。无明确 2026 年日期的新 release；App Store 仅 \"Fix some bugs\"。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。无明确 2026 年日期的新 release；App Store 仅 \"Fix some bugs\"。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，无明确日期的 2026 新 release）"
+    },
+    {
+      "id": "raycast",
+      "name": "Raycast",
+      "category": "peripheral",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: raycast"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新为 v2.15(12/3)：Stock Tracker 并入 Calculator、新用户 Team 引导步骤、Changelog 扩展、AI Usage 菜单栏项新增 Upgrade Plan / Top Up Credits；v2.14 为 Raycast MCP 本地 server（日期 11/25 或 11/27 来源不一）。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。最新为 v2.15(12/3)：Stock Tracker 并入 Calculator、新用户 Team 引导步骤、Changelog 扩展、AI Usage 菜单栏项新增 Upgrade Plan / Top Up Credits；v2.14 为 Raycast MCP 本地 server（日期 11/25 或 11/27 来源不一）。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，最新仍为 v2.15（12/2-12/3），与上次报告一致）"
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "category": "orchestrator",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: replit"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。docs.replit.com 索引最新为 9 月条目，无 12 月条目。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。docs.replit.com 索引最新为 9 月条目，无 12 月条目。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，最新为 9/25 条目，无 12 月条目）"
+    },
+    {
+      "id": "superwhisper",
+      "name": "Superwhisper",
+      "category": "peripheral",
+      "threat": "lo",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "fetched_urls": [
+        "WebSearch: superwhisper"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新为 3.5.0(11/27)新 Home 与快捷键修复；3.4.0(11/19)双击快捷键、Shortcuts 标签页、Send 快捷键、S1 英文实时；11/3 登陆 Linux；7/16 CLI 与 MCP 集成。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。最新为 3.5.0(11/27)新 Home 与快捷键修复；3.4.0(11/19)双击快捷键、Shortcuts 标签页、Send 快捷键、S1 英文实时；11/3 登陆 Linux；7/16 CLI 与 MCP 集成。",
+      "last_seen_at": "2026-12-08T16:14:17Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底，最新仍为 3.5.0（11/27），无 12 月条目）"
+    }
+  ],
+  "alerts": []
+}
