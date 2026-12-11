@@ -1,14 +1,14 @@
 {
-  "report_date": "2026-12-09",
-  "generated_at": "2026-12-09T16:14:45Z",
+  "report_date": "2026-12-11",
+  "generated_at": "2026-12-11T16:14:23Z",
   "summary": {
     "total_tracked": 15,
-    "fetched_ok": 15,
+    "fetched_ok": 9,
     "fetch_error": 0,
-    "has_changes": 3,
+    "skipped": 6,
+    "has_changes": 2,
     "new_alerts": 0,
-    "skipped": 0,
-    "note": "hn.algolia.com、openai.com 不在会话网络白名单（ENOTFOUND，需在 session network settings 放行）；仅 api.github.com 与 WebSearch 可用，除 GitHub 源外均为 WebSearch 兜底，来源非官方。GitHub 响应被截断，仅读前 17-18 条。"
+    "note": "hn.algolia.com、openai.com 仍不在会话网络白名单（ENOTFOUND）；除 GitHub 源外均为 WebSearch 兜底，来源非官方。notion-ai/slack/reflect/raycast/replit/superwhisper 本次跳过，沿用 baseline。"
   },
   "competitors": [
     {
@@ -22,12 +22,12 @@
       "fetched_urls": [
         "WebSearch: cursor"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（WebSearch 兜底；仅见无日期的 Team MCP、cloud agent environments 条目，无 12 月确认新条目）",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（WebSearch 兜底；仅见无日期的 Team MCP、cloud agent environments 条目，无 12 月确认新条目）",
-      "last_seen_at": "2026-12-09T16:14:45Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（无带日期的 12 月 IDE 条目；仅见 Agents Window 等已知内容）",
+      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（无带日期的 12 月 IDE 条目；仅见 Agents Window 等已知内容）",
+      "last_seen_at": "2026-12-11T16:14:23Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次抓取未发现相关变化（WebSearch 兜底；仅见无日期的 Team MCP、cloud agent environments 条目，无 12 月确认新条目）"
+      "no_change_reason": "WebSearch 兜底未发现新的 12 月条目"
     },
     {
       "id": "openai",
@@ -40,12 +40,12 @@
       "fetched_urls": [
         "WebSearch: openai"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（openai.com 不可达；WebSearch 仅见 4/22 workspace agents，无 12 月条目）",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（openai.com 不可达；WebSearch 仅见 4/22 workspace agents，无 12 月条目）",
-      "last_seen_at": "2026-12-09T16:14:45Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（openai.com 不可达；仅见 4 月 workspace agents，无 12 月条目）",
+      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（openai.com 不可达；仅见 4 月 workspace agents，无 12 月条目）",
+      "last_seen_at": "2026-12-11T16:14:23Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次抓取未发现相关变化（openai.com 不可达；WebSearch 仅见 4/22 workspace agents，无 12 月条目）"
+      "no_change_reason": "WebSearch 兜底未发现新的 12 月条目"
     },
     {
       "id": "windsurf",
@@ -58,21 +58,21 @@
       "fetched_urls": [
         "WebSearch: windsurf"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。第三方列 Devin Desktop (Windsurf) v3.16.11（12/2）；官方文档已以 Devin Desktop 称呼产品。",
-      "content_hash": "来源：WebSearch 结果，非官方原文。第三方列 Devin Desktop (Windsurf) v3.16.11（12/2）；官方文档已以 Devin Desktop 称呼产品。",
-      "last_seen_at": "2026-12-09T16:14:45Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。Devin Desktop 官方 changelog 12/3 条目：Desktop 内可直接播放 Devin 附带的音频文件；Agent Window 对齐 Devin web app（sessions sidebar、Automations）。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。Devin Desktop 官方 changelog 12/3 条目：Desktop 内可直接播放 Devin 附带的音频文件；Agent Window 对齐 Devin web app（sessions sidebar、Automations）。",
+      "last_seen_at": "2026-12-11T16:14:23Z",
       "changes": [
         {
-          "type": "positioning",
-          "description": "文档中产品名已变为 Devin Desktop (Windsurf)，第三方列 v3.16.11 于 12/2 发布（无功能列表）",
-          "evidence": "摘要转述：「Windsurf's documentation now refers to the product as Devin Desktop (Windsurf)」（WebSearch 摘要）",
-          "source_url": "https://docs.devin.ai/desktop/changelog.md",
+          "type": "new_feature",
+          "description": "Devin Desktop 12/3：可在 Desktop 内直接播放 Devin 附带的音频文件",
+          "evidence": "「Click an audio file attached by Devin in chat to play it in Desktop without a download.」",
+          "source_url": "https://docs.devin.ai/desktop/changelog",
           "meee2_relevance": null,
           "threat_signal": false
         }
       ],
       "key_findings": [
-        "推断：品牌向 Devin 合并，本次无功能细节可判断与 meee2 锚点的重叠"
+        "Devin Desktop 12/3：可在 Desktop 内直接播放 Devin 附带的音频文件"
       ],
       "no_change_reason": null
     },
@@ -87,12 +87,12 @@
       "fetched_urls": [
         "WebSearch: claude-ai"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（第三方称 Claude Code 2.1.334 于 12/1 发布，已在 baseline）",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（第三方称 Claude Code 2.1.334 于 12/1 发布，已在 baseline）",
-      "last_seen_at": "2026-12-09T16:14:45Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（Claude Code 2.1.334 于 12/1 已在 baseline）",
+      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（Claude Code 2.1.334 于 12/1 已在 baseline）",
+      "last_seen_at": "2026-12-11T16:14:23Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次抓取未发现相关变化（第三方称 Claude Code 2.1.334 于 12/1 发布，已在 baseline）"
+      "no_change_reason": "WebSearch 兜底未发现新的 12 月条目"
     },
     {
       "id": "github-copilot",
@@ -100,28 +100,17 @@
       "category": "orchestrator",
       "threat": "hi",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
         "WebSearch: github-copilot"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。11/9 周报提及 agent session 排序；第三方称 VS Code Copilot v1.149 于 12/2 发布。",
-      "content_hash": "来源：WebSearch 结果，非官方原文。11/9 周报提及 agent session 排序；第三方称 VS Code Copilot v1.149 于 12/2 发布。",
-      "last_seen_at": "2026-12-09T16:14:45Z",
-      "changes": [
-        {
-          "type": "new_feature",
-          "description": "11/9 周报新增：VS Code 中可查看哪些 agent session 最需要用户处理（baseline 仅见 10 月周报）",
-          "evidence": "摘要转述：「see which agent sessions need you first in VS Code」（WebSearch 摘要，非逐字原文）",
-          "source_url": "https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9",
-          "meee2_relevance": "推断：触及锚点 1/5（人按优先级介入多个 agent session），但仍是 IDE 内、非跨工具、非菜单栏，重叠有限",
-          "threat_signal": false
-        }
-      ],
-      "key_findings": [
-        "推断：Copilot 正在向 agent session 注意力排序延伸，值得后续观察是否出现跨工具 session 视图"
-      ],
-      "no_change_reason": null
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（最新仍为 10/28 VS Code Agent Host，已在 baseline 范围）",
+      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（最新仍为 10/28 VS Code Agent Host，已在 baseline 范围）",
+      "last_seen_at": "2026-12-11T16:14:23Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "WebSearch 兜底未发现新的 12 月条目"
     },
     {
       "id": "gemini",
@@ -134,12 +123,12 @@
       "fetched_urls": [
         "WebSearch: gemini"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 I/O 2026 已知内容，无 12 月条目）",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 I/O 2026 已知内容，无 12 月条目）",
-      "last_seen_at": "2026-12-09T16:14:45Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 I/O 2026 已知内容）",
+      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 I/O 2026 已知内容）",
+      "last_seen_at": "2026-12-11T16:14:23Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次抓取未发现相关变化（仅见 I/O 2026 已知内容，无 12 月条目）"
+      "no_change_reason": "WebSearch 兜底未发现新的 12 月条目"
     },
     {
       "id": "linear",
@@ -154,10 +143,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（12/3 Linear Documents 已在 baseline）",
       "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（12/3 Linear Documents 已在 baseline）",
-      "last_seen_at": "2026-12-09T16:14:45Z",
+      "last_seen_at": "2026-12-11T16:14:23Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次抓取未发现相关变化（12/3 Linear Documents 已在 baseline）"
+      "no_change_reason": "WebSearch 兜底未发现新的 12 月条目"
     },
     {
       "id": "producthunt-ai",
@@ -165,28 +154,17 @@
       "category": "new_entrant_watch",
       "threat": "md",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
         "WebSearch: producthunt-ai"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。PH/HN feed 不可达；检索见 Mira（12/6 PH Daily #1，聚合站）、Ambiguous Workspace、Kollab。",
-      "content_hash": "来源：WebSearch 结果，非官方原文。PH/HN feed 不可达；检索见 Mira（12/6 PH Daily #1，聚合站）、Ambiguous Workspace、Kollab。",
-      "last_seen_at": "2026-12-09T16:14:45Z",
-      "changes": [
-        {
-          "type": "new_feature",
-          "description": "新品 Mira 自称 agent workspace，含跨 session @-handoff 与 AI triage（聚合站转述，非官方原文）",
-          "evidence": "「the agent workspace for builders who can't stop shipping」（aitoolly 聚合站对 Mira 的描述，WebSearch 摘要转述）",
-          "source_url": "https://aitoolly.com/producthunt-daily/2026-12-06",
-          "meee2_relevance": "锚点 4（跨 session artifact/handoff）与锚点 1（多 agent 协同）可能触碰；推断：仅有一句话描述，无法确认是否含人在 agent 图内或 live link",
-          "threat_signal": false
-        }
-      ],
-      "key_findings": [
-        "推断：Mira 命中 agent / workspace / session 三个 watch_keywords，建议加入 sources.json 跟踪并抓取其官方页面确认定位"
-      ],
-      "no_change_reason": null
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。PH/HN feed 不可达；检索仅见 Mira（12/6，已在 baseline）、Kollab、Granular.Build（无日期）。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。PH/HN feed 不可达；检索仅见 Mira（12/6，已在 baseline）、Kollab、Granular.Build（无日期）。",
+      "last_seen_at": "2026-12-11T16:14:23Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "WebSearch 兜底未发现新的 12 月条目"
     },
     {
       "id": "github-cc-ecosystem",
@@ -194,7 +172,7 @@
       "category": "new_entrant_watch",
       "threat": "md",
       "threat_changed": false,
-      "has_changes": false,
+      "has_changes": true,
       "fetch_status": "ok",
       "fetched_urls": [
         "https://api.github.com/search/repositories?q=topic%3Aclaude-code&sort=stars&order=desc&per_page=25",
@@ -202,12 +180,41 @@
         "https://api.github.com/search/repositories?q=claude+code+cockpit+terminal&sort=stars&order=desc&per_page=25",
         "https://api.github.com/search/repositories?q=claude+code+meta-harness+agent+swarm&sort=stars&order=desc&per_page=20"
       ],
-      "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。API 4/4 成功，各查询响应被截断（17-18 条）。本次 full_name: morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, stablyai/orca, farion1231/cc-switch, paperclipai/paperclip, thedotmack/claude-mem, kounetsuman/zashiki, handmux/handmux, Innovology/claude-dispatcher, cosmix/loom, iAmCorey/kooky, martinbon39/agora, alchaincyf/fanbox, larchanka/ppc-code-ai-agent, IWhitebird/claude-jr",
-      "content_hash": "来源：GitHub 开源仓库，非官方原文。API 4/4 成功，各查询响应被截断（17-18 条）。本次 full_name: morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, stablyai/orca, farion1231/cc-switch, paperclipai/paperclip, thedotmack/claude-mem,",
-      "last_seen_at": "2026-12-09T16:14:45Z",
-      "changes": [],
-      "key_findings": [],
-      "no_change_reason": "本次抓取未发现相关变化（GitHub API 4/4 成功，响应被截断仅读前 17-18 条；相对 baseline 新出现的 12 个仓库均为旧仓库或低星，不满足近期活跃过滤，跳过）",
+      "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。本次 full_name: morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, stablyai/orca, farion1231/cc-switch, paperclipai/paperclip, thedotmack/claude-mem, kounetsuman/zashiki, handmux/handmux, Innovology/claude-dispatcher, cosmix/loom, iAmCorey/kooky, martinbon39/agora, alchaincyf/fanbox, larchanka/ppc-code-ai-agent, IWhitebird/claude-jr, developer-hq/DevAtlas, alexjbarnes/cockpit, dotdevdotdev/agentwire-dev, trevormil/TerMinal",
+      "content_hash": "来源：GitHub 开源仓库，非官方原文。本次 full_name: morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, stablyai/orca, farion1231/cc-switch, paperclipai/paperclip, thedotmack/claude-mem, kounetsuman/zashiki, handmux",
+      "last_seen_at": "2026-12-11T16:14:23Z",
+      "changes": [
+        {
+          "type": "new_entrant",
+          "description": "新活跃仓库 developer-hq/DevAtlas（建议下次加入 sources.json 观察）",
+          "evidence": "「Local-first open-source cockpit for orchestrating parallel Claude Code, Codex &…」",
+          "source_url": "https://github.com/developer-hq/DevAtlas",
+          "meee2_relevance": "部分触碰锚点 1（多 session 驾驶舱），目前星标极低，无 live link / 人在图内迹象；推断：cockpit, orchestrat, agent 命中 watch_keywords",
+          "threat_signal": false
+        },
+        {
+          "type": "new_entrant",
+          "description": "新活跃仓库 alexjbarnes/cockpit（建议下次加入 sources.json 观察）",
+          "evidence": "「Claude Code, freed from your terminal: parallel sessions on any device, sched…」",
+          "source_url": "https://github.com/alexjbarnes/cockpit",
+          "meee2_relevance": "部分触碰锚点 1（多 session 驾驶舱），目前星标极低，无 live link / 人在图内迹象；推断：session, cockpit 命中 watch_keywords",
+          "threat_signal": false
+        },
+        {
+          "type": "new_entrant",
+          "description": "新活跃仓库 dotdevdotdev/agentwire-dev（建议下次加入 sources.json 观察）",
+          "evidence": "「A self-hosted, keyboard-driven cockpit for running a whole fleet of Claude Code」",
+          "source_url": "https://github.com/dotdevdotdev/agentwire-dev",
+          "meee2_relevance": "部分触碰锚点 1（多 session 驾驶舱），目前星标极低，无 live link / 人在图内迹象；推断：cockpit, agent 命中 watch_keywords",
+          "threat_signal": false
+        }
+      ],
+      "key_findings": [
+        "developer-hq/DevAtlas（13 stars, created 2026-11-30, pushed 2026-12-06）",
+        "alexjbarnes/cockpit（19 stars, created 2026-03-12, pushed 2026-12-11）",
+        "dotdevdotdev/agentwire-dev（23 stars, created 2025-12-31, pushed 2026-11-25）"
+      ],
+      "no_change_reason": null,
       "raw_snapshot_full_names": [
         "Aquaticats/Monochromatic",
         "DietrichGebert/ponytail",
@@ -277,16 +284,14 @@
       "threat": "md",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
-      "fetched_urls": [
-        "WebSearch: notion-ai"
-      ],
+      "fetch_status": "skipped",
+      "fetched_urls": [],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（最新仍为 10/19、10/13）",
       "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（最新仍为 10/19、10/13）",
-      "last_seen_at": "2026-12-09T16:14:45Z",
+      "last_seen_at": "2026-12-11T16:14:23Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次抓取未发现相关变化（最新仍为 10/19、10/13）"
+      "no_change_reason": "本次时间有限，md/lo 竞品跳过；沿用上次 baseline（HN 源不可达）"
     },
     {
       "id": "slack",
@@ -295,16 +300,14 @@
       "threat": "md",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
-      "fetched_urls": [
-        "WebSearch: slack"
-      ],
+      "fetch_status": "skipped",
+      "fetched_urls": [],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（11 月 Feature Drop 已在 baseline）",
       "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（11 月 Feature Drop 已在 baseline）",
-      "last_seen_at": "2026-12-09T16:14:45Z",
+      "last_seen_at": "2026-12-11T16:14:23Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次抓取未发现相关变化（11 月 Feature Drop 已在 baseline）"
+      "no_change_reason": "本次时间有限，md/lo 竞品跳过；沿用上次 baseline（HN 源不可达）"
     },
     {
       "id": "reflect",
@@ -313,16 +316,14 @@
       "threat": "md",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
-      "fetched_urls": [
-        "WebSearch: reflect"
-      ],
+      "fetch_status": "skipped",
+      "fetched_urls": [],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（无带日期的 2026 release）",
       "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（无带日期的 2026 release）",
-      "last_seen_at": "2026-12-09T16:14:45Z",
+      "last_seen_at": "2026-12-11T16:14:23Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次抓取未发现相关变化（无带日期的 2026 release）"
+      "no_change_reason": "本次时间有限，md/lo 竞品跳过；沿用上次 baseline（HN 源不可达）"
     },
     {
       "id": "raycast",
@@ -331,16 +332,14 @@
       "threat": "md",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
-      "fetched_urls": [
-        "WebSearch: raycast"
-      ],
+      "fetch_status": "skipped",
+      "fetched_urls": [],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（v2.15 已在 baseline）",
       "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（v2.15 已在 baseline）",
-      "last_seen_at": "2026-12-09T16:14:45Z",
+      "last_seen_at": "2026-12-11T16:14:23Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次抓取未发现相关变化（v2.15 已在 baseline）"
+      "no_change_reason": "本次时间有限，md/lo 竞品跳过；沿用上次 baseline（HN 源不可达）"
     },
     {
       "id": "replit",
@@ -349,16 +348,14 @@
       "threat": "md",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
-      "fetched_urls": [
-        "WebSearch: replit"
-      ],
+      "fetch_status": "skipped",
+      "fetched_urls": [],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（最新仍为 9/25 条目）",
       "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（最新仍为 9/25 条目）",
-      "last_seen_at": "2026-12-09T16:14:45Z",
+      "last_seen_at": "2026-12-11T16:14:23Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次抓取未发现相关变化（最新仍为 9/25 条目）"
+      "no_change_reason": "本次时间有限，md/lo 竞品跳过；沿用上次 baseline（HN 源不可达）"
     },
     {
       "id": "superwhisper",
@@ -367,16 +364,14 @@
       "threat": "lo",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
-      "fetched_urls": [
-        "WebSearch: superwhisper"
-      ],
+      "fetch_status": "skipped",
+      "fetched_urls": [],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（3.5.0 已在 baseline）",
       "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（3.5.0 已在 baseline）",
-      "last_seen_at": "2026-12-09T16:14:45Z",
+      "last_seen_at": "2026-12-11T16:14:23Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次抓取未发现相关变化（3.5.0 已在 baseline）"
+      "no_change_reason": "本次时间有限，md/lo 竞品跳过；沿用上次 baseline（HN 源不可达）"
     }
   ],
   "alerts": []
