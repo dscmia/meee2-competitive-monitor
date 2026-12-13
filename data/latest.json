@@ -1,14 +1,14 @@
 {
-  "report_date": "2026-12-12",
-  "generated_at": "2026-12-12T16:20:00Z",
+  "report_date": "2026-12-13",
+  "generated_at": "2026-12-13T16:30:00Z",
   "summary": {
     "total_tracked": 15,
-    "fetched_ok": 6,
+    "fetched_ok": 4,
     "fetch_error": 0,
-    "skipped": 9,
+    "skipped": 11,
     "has_changes": 1,
     "new_alerts": 0,
-    "note": "hn.algolia.com、openai.com、github.blog、blog.google 不在会话网络白名单（ENOTFOUND）；除 GitHub 源外均为 WebSearch 兜底（来源非官方）。gemini/linear/producthunt-ai 及 md/lo 竞品本次跳过，沿用 baseline。"
+    "note": "hn.algolia.com 不在会话网络白名单（ENOTFOUND），需在 Routine 环境网络设置中放行。crit 中 cursor/openai/claude-ai 走 WebSearch 兜底；windsurf/github-copilot 及 hi/md/lo 竞品本次跳过，沿用 baseline。"
   },
   "competitors": [
     {
@@ -22,12 +22,12 @@
       "fetched_urls": [
         "WebSearch: cursor"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（无带日期的 12 月 IDE 条目；仅见 Agents Window 等已知内容）",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（无带日期的 12 月 IDE 条目；仅见 Agents Window 等已知内容）",
-      "last_seen_at": "2026-12-12T16:20:00Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（无带日期的 12 月 IDE 条目（仅见 Agents Window、async subagents 等已知内容））",
+      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（无带日期的 12 月 IDE 条目（仅见 Agents Window、async subagents 等已知内容））",
+      "last_seen_at": "2026-12-13T16:30:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 未发现 12 月新条目（最新为 Cursor 3，4/2）"
+      "no_change_reason": "无带日期的 12 月 IDE 条目（仅见 Agents Window、async subagents 等已知内容）"
     },
     {
       "id": "openai",
@@ -40,12 +40,12 @@
       "fetched_urls": [
         "WebSearch: openai"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（openai.com 不可达；仅见 4 月 workspace agents，无 12 月条目）",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（openai.com 不可达；仅见 4 月 workspace agents，无 12 月条目）",
-      "last_seen_at": "2026-12-12T16:20:00Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 4 月 workspace agents，无 12 月新条目）",
+      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 4 月 workspace agents，无 12 月新条目）",
+      "last_seen_at": "2026-12-13T16:30:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 未发现 12 月新条目（仅 workspace agents，4 月已在 baseline 范围）"
+      "no_change_reason": "仅见 4 月 workspace agents，无 12 月新条目"
     },
     {
       "id": "windsurf",
@@ -54,7 +54,7 @@
       "threat": "crit",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
+      "fetch_status": "skipped",
       "fetched_urls": [
         "WebSearch: windsurf"
       ],
@@ -63,7 +63,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 仅见 12/2-12/3 Devin Desktop 条目（Browser tab 管理员设置、音频播放），无触碰锚点；已在 baseline 范围"
+      "no_change_reason": "本次未重新抓取（hn.algolia.com 等不在网络白名单），沿用 baseline；无新动态"
     },
     {
       "id": "claude-ai",
@@ -76,12 +76,12 @@
       "fetched_urls": [
         "WebSearch: claude-ai"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（Claude Code 2.1.334 于 12/1 已在 baseline）",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（Claude Code 2.1.334 于 12/1 已在 baseline）",
-      "last_seen_at": "2026-12-12T16:20:00Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 Claude Code 2.1.334-2.1.341 等已在 baseline 范围内的版本及 Claude Tag（12/8 GA，来自第三方 tracker，未在 baseline 出现但为 12 月 8 日条目，非官方原文，不足以判定变化））",
+      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 Claude Code 2.1.334-2.1.341 等已在 baseline 范围内的版本及 Claude Tag（12/8 GA，来自第三方 tracker，未在 baseline 出现但为 12 月 8 日条目，非官方原文，不足以判定变化））",
+      "last_seen_at": "2026-12-13T16:30:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 仅见 Claude Code 2.1.334（12/1，第三方来源，已在 baseline）"
+      "no_change_reason": "仅见 Claude Code 2.1.334-2.1.341 等已在 baseline 范围内的版本及 Claude Tag（12/8 GA，来自第三方 tra"
     },
     {
       "id": "github-copilot",
@@ -90,7 +90,7 @@
       "threat": "hi",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
+      "fetch_status": "skipped",
       "fetched_urls": [
         "WebSearch: github-copilot"
       ],
@@ -99,7 +99,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 最新仍为 10/28 VS Code Agent Host，无新动态"
+      "no_change_reason": "本次未重新抓取（hn.algolia.com 等不在网络白名单），沿用 baseline；无新动态"
     },
     {
       "id": "gemini",
@@ -117,7 +117,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次 hn.algolia.com/github.blog/blog.google 等域名不可达（ENOTFOUND），未重试；沿用 baseline"
+      "no_change_reason": "本次未重新抓取（hn.algolia.com 等不在网络白名单），沿用 baseline；无新动态"
     },
     {
       "id": "linear",
@@ -135,7 +135,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次 hn.algolia.com/github.blog/blog.google 等域名不可达（ENOTFOUND），未重试；沿用 baseline"
+      "no_change_reason": "本次未重新抓取（hn.algolia.com 等不在网络白名单），沿用 baseline；无新动态"
     },
     {
       "id": "producthunt-ai",
@@ -153,7 +153,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次 hn.algolia.com/github.blog/blog.google 等域名不可达（ENOTFOUND），未重试；沿用 baseline"
+      "no_change_reason": "本次未重新抓取（hn.algolia.com 等不在网络白名单），沿用 baseline；无新动态"
     },
     {
       "id": "github-cc-ecosystem",
@@ -169,29 +169,22 @@
         "https://api.github.com/search/repositories?q=claude+code+cockpit+terminal&sort=stars&order=desc&per_page=25",
         "https://api.github.com/search/repositories?q=claude+code+meta-harness+agent+swarm&sort=stars&order=desc&per_page=20"
       ],
-      "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, DietrichGebert/ponytail, Egonex-AI/Understand-Anything, GaoSSR/best-claude-hud, Graphify-Labs/graphify, IWhitebird/claude-jr, Innovology/claude-dispatcher, JuliusBrussee/caveman, Leonxlnx/taste-skill, NousResearch/hermes-agent, NovusEdge/glowup, Panniantong/Agent-Reach, Postmodum37/simple-claude-code-statusline, Sumit4codes/antiroute, Surething-io/cockpit, addyosmani/agent-skills, affaan-m/ECC, alchaincyf/fanbox, alexjbarnes/cockpit, alliecatowo/glassy, arikechen/ATF, artengin/claude-starred, c4rl05/agent-race-control, career-ops-hq/career-ops, cheaper-inference/OmniRoute, cosmix/loom, dotdevdotdev/agentwire-dev, emanuelrechsteiner/claude-rcode, farion1231/cc-switch, foolish-dev/teleia, garrytan/gstack, handmux/handmux, headroomlabs-ai/headroom, heygen-com/hyperframes, iAmCorey/kooky, itguyvv/CodeCockpit, kounetsuman/zashiki, larchanka/ppc-code-ai-agent, levibe/claude-code-statusline, luojiahai/code-by-wire, martinbon39/agora, morluto/rea, nashory/agent-cockpit, nextlevelbuilder/ui-ux-pro-max-skill, paperclipai/paperclip, pedro-rodiguero/agent-cockpit, pingdotgg/t3code, rayngnpc/mkcrew, realZillionX/InspireSkill, rtk-ai/rtk, ruvnet/RuView, ruvnet/ruflo, shehab267/ccbrief, stablyai/orca, thedotmack/claude-mem, trevormil/TerMinal, tt-a1i/archify, wallacemartinss/cc-cockpit, wilsen0/moku, arikechen/ATF, luojiahai/code-by-wire",
+      "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, DietrichGebert/ponytail, Egonex-AI/Understand-Anything, GaoSSR/best-claude-hud, Graphify-Labs/graphify, IWhitebird/claude-jr, Innovology/claude-dispatcher, JuliusBrussee/caveman, Leonxlnx/taste-skill, NousResearch/hermes-agent, NovusEdge/glowup, Panniantong/Agent-Reach, Postmodum37/simple-claude-code-statusline, Sumit4codes/antiroute, Surething-io/cockpit, addyosmani/agent-skills, affaan-m/ECC, alchaincyf/fanbox, alexjbarnes/cockpit, alliecatowo/glassy, arikechen/ATF, artengin/claude-starred, c4rl05/agent-race-control, career-ops-hq/career-ops, cheaper-inference/OmniRoute, cosmix/loom, dotdevdotdev/agentwire-dev, emanuelrechsteiner/claude-rcode, farion1231/cc-switch, foolish-dev/teleia, garrytan/gstack, handmux/handmux, headroomlabs-ai/headroom, heygen-com/hyperframes, iAmCorey/kooky, itguyvv/CodeCockpit, kounetsuman/zashiki, larchanka/ppc-code-ai-agent, levibe/claude-code-statusline, luojiahai/code-by-wire, martinbon39/agora, morluto/rea, nashory/agent-cockpit, nextlevelbuilder/ui-ux-pro-max-skill, paperclipai/paperclip, pedro-rodiguero/agent-cockpit, pingdotgg/t3code, rayngnpc/mkcrew, realZillionX/InspireSkill, rtk-ai/rtk, ruvnet/RuView, ruvnet/ruflo, shehab267/ccbrief, stablyai/orca, thedotmack/claude-mem, trevormil/TerMinal, tt-a1i/archify, wallacemartinss/cc-cockpit, wilsen0/moku, arikechen/ATF, luojiahai/code-by-wire, developer-hq/DevAtlas",
       "content_hash": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, DietrichGebert/ponytail, Egonex-AI/Understand-Anything, GaoSSR/best-claude-hud, Graphify-Labs/graphify, IWhitebird/claude-jr, Innovology/cl",
-      "last_seen_at": "2026-12-12T16:20:00Z",
+      "last_seen_at": "2026-12-13T16:30:00Z",
       "changes": [
         {
           "type": "new_entrant",
-          "description": "新活跃仓库 arikechen/ATF（macOS 原生终端 cockpit；建议下次加入 sources.json 观察）",
-          "evidence": "「Native macOS AI terminal cockpit for Claude Code, Codex CLI, and SSH」（pushed 2026-11-30，8 stars）",
-          "source_url": "https://github.com/arikechen/ATF",
-          "meee2_relevance": "推断：macOS 原生 + 多 agent cockpit，部分接近锚点 5 / 锚点 1；星标极低，无 live link / 人在图内迹象。terminal, cockpit 命中 watch_keywords",
-          "threat_signal": false
-        },
-        {
-          "type": "new_entrant",
-          "description": "新活跃仓库 luojiahai/code-by-wire（建议下次加入 sources.json 观察）",
-          "evidence": "「Pilot coding agents and monitor their telemetry from one cockpit」（pushed 2026-11-14，74 stars）",
-          "source_url": "https://github.com/luojiahai/code-by-wire",
-          "meee2_relevance": "推断：多 agent 监控驾驶舱，触碰锚点 1 的监控侧，无人在图内迹象；agent, cockpit 命中 watch_keywords",
+          "description": "新活跃仓库 developer-hq/DevAtlas（跨工具并行 session 的无限画布 cockpit；建议下次加入 sources.json 观察）",
+          "evidence": "「Local-first infinite-canvas cockpit for parallel Claude Code, Codex, and Antigravity sessions」（created 2026-11-30，pushed 2026-12-12，20 stars；描述为摘要转述）",
+          "source_url": "https://github.com/developer-hq/DevAtlas",
+          "meee2_relevance": "推断：canvas + 跨工具 session 触碰锚点 1/2 的外围，但原文未显示人在 agent 图内、live link 或 descriptive-first；星标极低。canvas, cockpit, session 命中 watch_keywords",
           "threat_signal": false
         }
       ],
       "key_findings": [
-        "本次 4 个 GitHub 查询均成功；其余活跃仓库均已在 baseline 去重列表中"
+        "本次抓取的 GitHub 查询：topic:claude-code、cockpit（前 18 条）、meta-harness、minimal 查询成功；仅 DevAtlas 为 baseline 外的近期活跃新仓库",
+        "其余新出现仓库（claude-code-pane、rurutia、alfred-tui 等）pushed 超 30 天且 created 超 60 天，按规则跳过"
       ],
       "no_change_reason": null,
       "raw_snapshot_full_names": [
@@ -255,7 +248,8 @@
         "wallacemartinss/cc-cockpit",
         "wilsen0/moku",
         "arikechen/ATF",
-        "luojiahai/code-by-wire"
+        "luojiahai/code-by-wire",
+        "developer-hq/DevAtlas"
       ]
     },
     {
@@ -272,7 +266,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次 hn.algolia.com/github.blog/blog.google 等域名不可达（ENOTFOUND），未重试；沿用 baseline"
+      "no_change_reason": "本次未重新抓取（hn.algolia.com 等不在网络白名单），沿用 baseline；无新动态"
     },
     {
       "id": "slack",
@@ -288,7 +282,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次 hn.algolia.com/github.blog/blog.google 等域名不可达（ENOTFOUND），未重试；沿用 baseline"
+      "no_change_reason": "本次未重新抓取（hn.algolia.com 等不在网络白名单），沿用 baseline；无新动态"
     },
     {
       "id": "reflect",
@@ -304,7 +298,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次 hn.algolia.com/github.blog/blog.google 等域名不可达（ENOTFOUND），未重试；沿用 baseline"
+      "no_change_reason": "本次未重新抓取（hn.algolia.com 等不在网络白名单），沿用 baseline；无新动态"
     },
     {
       "id": "raycast",
@@ -320,7 +314,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次 hn.algolia.com/github.blog/blog.google 等域名不可达（ENOTFOUND），未重试；沿用 baseline"
+      "no_change_reason": "本次未重新抓取（hn.algolia.com 等不在网络白名单），沿用 baseline；无新动态"
     },
     {
       "id": "replit",
@@ -336,7 +330,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次 hn.algolia.com/github.blog/blog.google 等域名不可达（ENOTFOUND），未重试；沿用 baseline"
+      "no_change_reason": "本次未重新抓取（hn.algolia.com 等不在网络白名单），沿用 baseline；无新动态"
     },
     {
       "id": "superwhisper",
@@ -352,7 +346,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次 hn.algolia.com/github.blog/blog.google 等域名不可达（ENOTFOUND），未重试；沿用 baseline"
+      "no_change_reason": "本次未重新抓取（hn.algolia.com 等不在网络白名单），沿用 baseline；无新动态"
     }
   ],
   "alerts": []
