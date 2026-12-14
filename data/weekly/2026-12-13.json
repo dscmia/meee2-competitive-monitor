@@ -1,0 +1,26 @@
+{
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "generated_at": "2026-12-14T15:10:00Z",
+  "narrative": "本周无 alerts、无威胁等级变动，无结构性威胁变化，维持观察。最集中的信号来自 GitHub Claude Code 生态雷达：12/7、12/11、12/12、12/13 四天都有新入场的 cockpit 类仓库（zashiki、claude-dispatcher、DevAtlas、agentwire-dev、ATF、code-by-wire 等），其中 12/7 的 zashiki 描述为「macOS app that watches Claude Code sessions and flags the one waiting on you」，12/13 的 DevAtlas 描述为跨 Claude Code/Codex/Antigravity 的无限画布 cockpit。推断：多 session cockpit 正在成为开源小项目的扎堆方向，触碰锚点 1/5 的外围，但日报均未显示人在 agent 图内、live link 或 descriptive-first，且星标极低。GitHub Copilot（12/9）的 VS Code「see which agent sessions need you first」与 Mira（12/9，仅聚合站转述）则是大厂/新品向「人按优先级介入多 agent session」靠拢的弱信号。数据局限：12/10 日报缺失，12/11–12/13 多数竞品被跳过沿用 baseline，且多为 WebSearch 兜底非官方来源，「无变化」的可信度有限。",
+  "recommendations": [
+    {
+      "headline": "把 DevAtlas 和 zashiki 加入 sources.json 做定向观察",
+      "detail": "日报已两次建议纳入 DevAtlas（12/11、12/13），zashiki 命中锚点 5 的 macOS 外围层。纳入后可持续跟踪其是否出现人在 agent 图内或跨工具 live link 的迹象，避免靠每日 cockpit 雷达被动发现。",
+      "priority": "md",
+      "basis": "依据：GitHub Claude Code 生态雷达 2026-12-07（zashiki）、2026-12-11 与 2026-12-13（DevAtlas）的 new_entrant 条目"
+    },
+    {
+      "headline": "核实 Mira 与 Copilot 的「按优先级介入 session」是否触及锚点 1",
+      "detail": "两者目前都只有摘要转述，无官方原文。建议下次日报优先抓取 Mira 官方页与 Copilot 更新日志原文，再决定是否上调威胁等级，在此之前不做升级判断。",
+      "priority": "md",
+      "basis": "依据：Product Hunt AI 新品雷达（Mira）2026-12-09、GitHub Copilot 2026-12-09 的 new_feature 条目"
+    },
+    {
+      "headline": "修复日报网络白名单与跳过问题以保证监控覆盖",
+      "detail": "多日 summary.note 记录 hn.algolia.com、openai.com、github.blog 等域名 ENOTFOUND，12/11–12/13 跳过竞品从 6 个增至 11 个，12/10 日报缺失。覆盖下降会让「无变化」结论失真，建议在 Routine 环境网络设置中放行相关域名。",
+      "priority": "hi",
+      "basis": "依据：2026-12-07 至 2026-12-13 各日报 summary 的 skipped 数与 note（12/11 skipped 6、12/12 skipped 9、12/13 skipped 11；12/10 无日报）"
+    }
+  ]
+}
