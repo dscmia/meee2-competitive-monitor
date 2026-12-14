@@ -1,14 +1,14 @@
 {
-  "report_date": "2026-12-13",
-  "generated_at": "2026-12-13T16:30:00Z",
+  "report_date": "2026-12-14",
+  "generated_at": "2026-12-14T16:30:00Z",
   "summary": {
     "total_tracked": 15,
-    "fetched_ok": 4,
+    "fetched_ok": 3,
     "fetch_error": 0,
-    "skipped": 11,
-    "has_changes": 1,
+    "skipped": 12,
+    "has_changes": 0,
     "new_alerts": 0,
-    "note": "hn.algolia.com 不在会话网络白名单（ENOTFOUND），需在 Routine 环境网络设置中放行。crit 中 cursor/openai/claude-ai 走 WebSearch 兜底；windsurf/github-copilot 及 hi/md/lo 竞品本次跳过，沿用 baseline。"
+    "note": "hn.algolia.com、openai.com 不在会话网络白名单（ENOTFOUND），需在 Routine 环境网络设置中放行。本次实际抓取：GitHub API（4 条查询）+ WebSearch（cursor、claude-ai）；其余竞品跳过，沿用 baseline。无新 alert。"
   },
   "competitors": [
     {
@@ -22,12 +22,12 @@
       "fetched_urls": [
         "WebSearch: cursor"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（无带日期的 12 月 IDE 条目（仅见 Agents Window、async subagents 等已知内容））",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（无带日期的 12 月 IDE 条目（仅见 Agents Window、async subagents 等已知内容））",
-      "last_seen_at": "2026-12-13T16:30:00Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（结果均无可确认的 12 月日期条目）",
+      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（结果均无可确认的 12 月日期条目）",
+      "last_seen_at": "2026-12-14T16:30:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "无带日期的 12 月 IDE 条目（仅见 Agents Window、async subagents 等已知内容）"
+      "no_change_reason": "WebSearch 无带日期的 12 月 IDE 条目"
     },
     {
       "id": "openai",
@@ -36,16 +36,16 @@
       "threat": "crit",
       "threat_changed": false,
       "has_changes": false,
-      "fetch_status": "ok",
+      "fetch_status": "skipped",
       "fetched_urls": [
-        "WebSearch: openai"
+        "WebSearch: openai (本次未重新搜索，沿用 baseline)"
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 4 月 workspace agents，无 12 月新条目）",
       "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 4 月 workspace agents，无 12 月新条目）",
-      "last_seen_at": "2026-12-13T16:30:00Z",
+      "last_seen_at": "2026-12-14T16:30:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "仅见 4 月 workspace agents，无 12 月新条目"
+      "no_change_reason": "openai.com 不可达，本次未重新抓取，沿用 baseline"
     },
     {
       "id": "windsurf",
@@ -76,12 +76,12 @@
       "fetched_urls": [
         "WebSearch: claude-ai"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 Claude Code 2.1.334-2.1.341 等已在 baseline 范围内的版本及 Claude Tag（12/8 GA，来自第三方 tracker，未在 baseline 出现但为 12 月 8 日条目，非官方原文，不足以判定变化））",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 Claude Code 2.1.334-2.1.341 等已在 baseline 范围内的版本及 Claude Tag（12/8 GA，来自第三方 tracker，未在 baseline 出现但为 12 月 8 日条目，非官方原文，不足以判定变化））",
-      "last_seen_at": "2026-12-13T16:30:00Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 projects 新版本 12/1 条目、async tools 12/9 条目的二手转述，无可引用原文，不足以判定变化）",
+      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 projects 新版本 12/1 条目、async tools 12/9 条目的二手转述，无可引用原文，不足以判定变化）",
+      "last_seen_at": "2026-12-14T16:30:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "仅见 Claude Code 2.1.334-2.1.341 等已在 baseline 范围内的版本及 Claude Tag（12/8 GA，来自第三方 tra"
+      "no_change_reason": "仅有 WebSearch 摘要转述，无可引原文，不判定为变化"
     },
     {
       "id": "github-copilot",
@@ -161,7 +161,7 @@
       "category": "new_entrant_watch",
       "threat": "md",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
         "https://api.github.com/search/repositories?q=topic%3Aclaude-code&sort=stars&order=desc&per_page=25",
@@ -169,24 +169,12 @@
         "https://api.github.com/search/repositories?q=claude+code+cockpit+terminal&sort=stars&order=desc&per_page=25",
         "https://api.github.com/search/repositories?q=claude+code+meta-harness+agent+swarm&sort=stars&order=desc&per_page=20"
       ],
-      "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, DietrichGebert/ponytail, Egonex-AI/Understand-Anything, GaoSSR/best-claude-hud, Graphify-Labs/graphify, IWhitebird/claude-jr, Innovology/claude-dispatcher, JuliusBrussee/caveman, Leonxlnx/taste-skill, NousResearch/hermes-agent, NovusEdge/glowup, Panniantong/Agent-Reach, Postmodum37/simple-claude-code-statusline, Sumit4codes/antiroute, Surething-io/cockpit, addyosmani/agent-skills, affaan-m/ECC, alchaincyf/fanbox, alexjbarnes/cockpit, alliecatowo/glassy, arikechen/ATF, artengin/claude-starred, c4rl05/agent-race-control, career-ops-hq/career-ops, cheaper-inference/OmniRoute, cosmix/loom, dotdevdotdev/agentwire-dev, emanuelrechsteiner/claude-rcode, farion1231/cc-switch, foolish-dev/teleia, garrytan/gstack, handmux/handmux, headroomlabs-ai/headroom, heygen-com/hyperframes, iAmCorey/kooky, itguyvv/CodeCockpit, kounetsuman/zashiki, larchanka/ppc-code-ai-agent, levibe/claude-code-statusline, luojiahai/code-by-wire, martinbon39/agora, morluto/rea, nashory/agent-cockpit, nextlevelbuilder/ui-ux-pro-max-skill, paperclipai/paperclip, pedro-rodiguero/agent-cockpit, pingdotgg/t3code, rayngnpc/mkcrew, realZillionX/InspireSkill, rtk-ai/rtk, ruvnet/RuView, ruvnet/ruflo, shehab267/ccbrief, stablyai/orca, thedotmack/claude-mem, trevormil/TerMinal, tt-a1i/archify, wallacemartinss/cc-cockpit, wilsen0/moku, arikechen/ATF, luojiahai/code-by-wire, developer-hq/DevAtlas",
+      "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, DietrichGebert/ponytail, Egonex-AI/Understand-Anything, GaoSSR/best-claude-hud, Graphify-Labs/graphify, IWhitebird/claude-jr, Innovology/claude-dispatcher, JuliusBrussee/caveman, Leonxlnx/taste-skill, NousResearch/hermes-agent, NovusEdge/glowup, Panniantong/Agent-Reach, Postmodum37/simple-claude-code-statusline, Sumit4codes/antiroute, Surething-io/cockpit, addyosmani/agent-skills, affaan-m/ECC, alchaincyf/fanbox, alexjbarnes/cockpit, alliecatowo/glassy, arikechen/ATF, artengin/claude-starred, c4rl05/agent-race-control, career-ops-hq/career-ops, cheaper-inference/OmniRoute, cosmix/loom, dotdevdotdev/agentwire-dev, emanuelrechsteiner/claude-rcode, farion1231/cc-switch, foolish-dev/teleia, garrytan/gstack, handmux/handmux, headroomlabs-ai/headroom, heygen-com/hyperframes, iAmCorey/kooky, itguyvv/CodeCockpit, kounetsuman/zashiki, larchanka/ppc-code-ai-agent, levibe/claude-code-statusline, luojiahai/code-by-wire, martinbon39/agora, morluto/rea, nashory/agent-cockpit, nextlevelbuilder/ui-ux-pro-max-skill, paperclipai/paperclip, pedro-rodiguero/agent-cockpit, pingdotgg/t3code, rayngnpc/mkcrew, realZillionX/InspireSkill, rtk-ai/rtk, ruvnet/RuView, ruvnet/ruflo, shehab267/ccbrief, stablyai/orca, thedotmack/claude-mem, trevormil/TerMinal, tt-a1i/archify, wallacemartinss/cc-cockpit, wilsen0/moku, arikechen/ATF, luojiahai/code-by-wire, developer-hq/DevAtlas, cathrynlavery/diagram-design, jiliangarette/claude-code-pane, RiceGrainRain/alfred-tui",
       "content_hash": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, DietrichGebert/ponytail, Egonex-AI/Understand-Anything, GaoSSR/best-claude-hud, Graphify-Labs/graphify, IWhitebird/claude-jr, Innovology/cl",
-      "last_seen_at": "2026-12-13T16:30:00Z",
-      "changes": [
-        {
-          "type": "new_entrant",
-          "description": "新活跃仓库 developer-hq/DevAtlas（跨工具并行 session 的无限画布 cockpit；建议下次加入 sources.json 观察）",
-          "evidence": "「Local-first infinite-canvas cockpit for parallel Claude Code, Codex, and Antigravity sessions」（created 2026-11-30，pushed 2026-12-12，20 stars；描述为摘要转述）",
-          "source_url": "https://github.com/developer-hq/DevAtlas",
-          "meee2_relevance": "推断：canvas + 跨工具 session 触碰锚点 1/2 的外围，但原文未显示人在 agent 图内、live link 或 descriptive-first；星标极低。canvas, cockpit, session 命中 watch_keywords",
-          "threat_signal": false
-        }
-      ],
-      "key_findings": [
-        "本次抓取的 GitHub 查询：topic:claude-code、cockpit（前 18 条）、meta-harness、minimal 查询成功；仅 DevAtlas 为 baseline 外的近期活跃新仓库",
-        "其余新出现仓库（claude-code-pane、rurutia、alfred-tui 等）pushed 超 30 天且 created 超 60 天，按规则跳过"
-      ],
-      "no_change_reason": null,
+      "last_seen_at": "2026-12-14T16:30:00Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "来源：GitHub 开源仓库，非官方。新出现的仓库中近期活跃者仅 cathrynlavery/diagram-design（diagram 设计工具包），与 meee2 锚点无结构重叠；其余为非近期活跃的老仓库。DevAtlas 已在上次报告。WebFetch 因页面截断仅读到部分 items。",
       "raw_snapshot_full_names": [
         "Aquaticats/Monochromatic",
         "DietrichGebert/ponytail",
