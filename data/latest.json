@@ -1,14 +1,14 @@
 {
-  "report_date": "2026-12-16",
-  "generated_at": "2026-12-16T16:14:20Z",
+  "report_date": "2026-12-17",
+  "generated_at": "2026-12-17T16:06:10Z",
   "summary": {
     "total_tracked": 15,
     "fetched_ok": 8,
     "fetch_error": 0,
     "skipped": 7,
-    "has_changes": 2,
+    "has_changes": 1,
     "new_alerts": 0,
-    "note": "hn.algolia.com、github.blog、raycast.com 等不在会话网络白名单（ENOTFOUND），需在 Routine 环境网络设置中放行。本次实际抓取：GitHub API（4 条查询，部分被截断）+ WebSearch（cursor、openai、windsurf、claude-ai、github-copilot、gemini、linear）；其余竞品跳过，沿用 baseline。无新 alert。"
+    "note": "hn.algolia.com 不在会话网络白名单（ENOTFOUND），需在 Routine 环境网络设置放行。本次：GitHub API（4 条）+ WebSearch（crit/hi 7 家）；md/lo 跳过沿用 baseline。无新 alert。"
   },
   "competitors": [
     {
@@ -20,14 +20,14 @@
       "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
-        "WebSearch: cursor"
+        "WebSearch: https://cursor.com/docs/release-notes/ide"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（结果均无可确认的 12 月日期条目）",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（结果均无可确认的 12 月日期条目）",
-      "last_seen_at": "2026-12-16T16:14:20Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。WebSearch 结果均无可确认的 12 月日期条目（仅见 3.0 Agents Window 等无日期片段）",
+      "content_hash": "来源：WebSearch 结果，非官方原文。WebSearch 结果均无可确认的 12 月日期条目（仅见 3.0 Agents Window 等无日期片段）",
+      "last_seen_at": "2026-12-17T16:06:10Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 未找到可确认的 12 月日期条目（仅见无日期的官方页面）"
+      "no_change_reason": "WebSearch 结果均无可确认的 12 月日期条目（仅见 3.0 Agents Window 等无日期片段）"
     },
     {
       "id": "openai",
@@ -35,37 +35,17 @@
       "category": "orchestrator",
       "threat": "crit",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
-        "WebSearch: openai"
+        "WebSearch: https://openai.com/index/introducing-workspace-agents-in-chatgpt/"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。TechCrunch 12/2：OpenAI 向 ChatGPT Plus 推出 Dots agent，新增 activity view 可监控并停止进行中任务；移动端新增 Dots tab。12/4 composer predictions 出 beta（Pro）。",
-      "content_hash": "来源：WebSearch 结果，非官方原文。TechCrunch 12/2：OpenAI 向 ChatGPT Plus 推出 Dots agent，新增 activity view 可监控并停止进行中任务；移动端新增 Dots tab。12/4 composer predictions 出 beta（Pro）。",
-      "last_seen_at": "2026-12-16T16:14:20Z",
-      "changes": [
-        {
-          "type": "new_feature",
-          "description": "Dots agent 下放到 ChatGPT Plus，新增任务 activity view（可监控/停止）",
-          "evidence": "「monitor ongoing tasks through a new activity view and stop any of them」（来源：WebSearch 摘要转述 TechCrunch，非官方原文）",
-          "source_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-          "meee2_relevance": "推断：人在回路监控 agent 任务，弱触及锚点 1/5；但仅为任务监控 UI，无 session 同构 / live link / 菜单栏迹象，不足以升级威胁",
-          "threat_signal": false
-        },
-        {
-          "type": "other",
-          "description": "ChatGPT release notes：GPT-6.3 Astra 12/11 上线（模型更新）",
-          "evidence": "「GPT-6.3 Astra in ChatGPT from December 11, 2026」（WebSearch 摘要，非官方原文）",
-          "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-image-upload",
-          "meee2_relevance": null,
-          "threat_signal": false
-        }
-      ],
-      "key_findings": [
-        "Dots agent 12/2 扩展到 Plus（二手转述）",
-        "12/11 GPT-6.3 Astra（模型更新，与锚点无关）"
-      ],
-      "no_change_reason": null
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。仅见 4 月 workspace agents 发布，无 12 月新条目",
+      "content_hash": "来源：WebSearch 结果，非官方原文。仅见 4 月 workspace agents 发布，无 12 月新条目",
+      "last_seen_at": "2026-12-17T16:06:10Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "仅见 4 月 workspace agents 发布，无 12 月新条目"
     },
     {
       "id": "windsurf",
@@ -76,14 +56,14 @@
       "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
-        "WebSearch: windsurf"
+        "WebSearch: https://docs.devin.ai/desktop/changelog"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。Devin Desktop 官方 changelog 12/3 条目：Desktop 内可直接播放 Devin 附带的音频文件；Agent Window 对齐 Devin web app（sessions sidebar、Automations）。",
-      "content_hash": "来源：WebSearch 结果，非官方原文。Devin Desktop 官方 changelog 12/3 条目：Desktop 内可直接播放 Devin 附带的音频文件；Agent Window 对齐 Devin web app（sessions sidebar、Automations）。",
-      "last_seen_at": "2026-12-16T16:14:20Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。仅重复 12/3 Devin Desktop 条目（音频播放、MCP 重名），已在 baseline；12/9 v3.17.16 仅第三方列出未证实",
+      "content_hash": "来源：WebSearch 结果，非官方原文。仅重复 12/3 Devin Desktop 条目（音频播放、MCP 重名），已在 baseline；12/9 v3.17.16 仅第三方列出未证实",
+      "last_seen_at": "2026-12-17T16:06:10Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "仅见 12/2 admin 浏览器站点限制、12/3 音频播放等 changelog 条目，无 session/协同相关新动态"
+      "no_change_reason": "仅重复 12/3 Devin Desktop 条目（音频播放、MCP 重名），已在 baseline；12/9 v3.17.16 仅第三方列出未证实"
     },
     {
       "id": "claude-ai",
@@ -94,14 +74,14 @@
       "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
-        "WebSearch: claude-ai"
+        "WebSearch: https://claude.com/resources/articles/introducing-routines-in-claude-code"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 projects 新版本 12/1 条目、async tools 12/9 条目的二手转述，无可引用原文，不足以判定变化）",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（仅见 projects 新版本 12/1 条目、async tools 12/9 条目的二手转述，无可引用原文，不足以判定变化）",
-      "last_seen_at": "2026-12-16T16:14:20Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。仅见 4 月 routines / 桌面重设计，无 12 月新条目",
+      "content_hash": "来源：WebSearch 结果，非官方原文。仅见 4 月 routines / 桌面重设计，无 12 月新条目",
+      "last_seen_at": "2026-12-17T16:06:10Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "WebSearch 无 12 月条目（仅 4 月 routines 发布内容，已知）"
+      "no_change_reason": "仅见 4 月 routines / 桌面重设计，无 12 月新条目"
     },
     {
       "id": "github-copilot",
@@ -112,14 +92,14 @@
       "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
-        "WebSearch: github-copilot"
+        "WebSearch: https://github.blog/changelog/2026-10-28-github-copilot-in-vs-code-universe-releases"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（最新仍为 10/28 VS Code Agent Host，已在 baseline 范围）",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（最新仍为 10/28 VS Code Agent Host，已在 baseline 范围）",
-      "last_seen_at": "2026-12-16T16:14:20Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新仍为 10/28 VS Code 条目，无 12 月新条目",
+      "content_hash": "来源：WebSearch 结果，非官方原文。最新仍为 10/28 VS Code 条目，无 12 月新条目",
+      "last_seen_at": "2026-12-17T16:06:10Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "未发现 12 月官方 changelog；最新为 11/9 周报（二手摘要）"
+      "no_change_reason": "最新仍为 10/28 VS Code 条目，无 12 月新条目"
     },
     {
       "id": "gemini",
@@ -130,23 +110,23 @@
       "has_changes": true,
       "fetch_status": "ok",
       "fetched_urls": [
-        "WebSearch: gemini"
+        "WebSearch: https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。Gemini app 12/14 推出 Agent tab（自带虚拟机，连接 Gmail/Calendar/Messages）；Gemini Live 挂断后可继续执行任务。",
-      "content_hash": "来源：WebSearch 结果，非官方原文。Gemini app 12/14 推出 Agent tab（自带虚拟机，连接 Gmail/Calendar/Messages）；Gemini Live 挂断后可继续执行任务。",
-      "last_seen_at": "2026-12-16T16:14:20Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。Gemini Agent 12/14 上线：新 \"Agent\" tab，使用自有虚拟机，跨 Gmail/Calendar/Drive/Docs/Sheets 执行多任务，锁屏后继续并通知（美加澳韩）",
+      "content_hash": "来源：WebSearch 结果，非官方原文。Gemini Agent 12/14 上线：新 \"Agent\" tab，使用自有虚拟机，跨 Gmail/Calendar/Drive/Docs/Sheets 执行多任务，锁屏后继续并通知（美加澳韩）",
+      "last_seen_at": "2026-12-17T16:06:10Z",
       "changes": [
         {
           "type": "new_feature",
-          "description": "Gemini app 新增消费级 Agent tab；Live 可在用户挂断后继续做任务",
-          "evidence": "「Live can now keep working on a task after the user hangs up」（WebSearch 摘要转述，非官方原文）",
-          "source_url": "https://engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook",
-          "meee2_relevance": "推断：后台持续执行（快 session）弱触及锚点 1，但面向消费者个人任务（订餐/打电话/购物），无人在 agent 图内、无跨工具 live link；不升级威胁",
+          "description": "Google 上线 Gemini Agent（独立 Agent tab，自带 VM，后台持续执行并通知）",
+          "evidence": "「It will keep working even when a user locks their phone and will notify them of updates.」（WebSearch 摘要，非官方原文）",
+          "source_url": "https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/",
+          "meee2_relevance": "弱触及锚点1（后台 agent 与人异步协同），但无 session 同构/人在 agent 图内的迹象",
           "threat_signal": false
         }
       ],
       "key_findings": [
-        "12/14 消费级 Gemini Agent 上线（US/CA/AU/KR）"
+        "推断：Gemini 走消费级单人 agent 路线，与 meee2 的人-AI 同协议范式暂无结构性重叠，威胁等级不变"
       ],
       "no_change_reason": null
     },
@@ -159,14 +139,14 @@
       "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
-        "WebSearch: linear"
+        "WebSearch: https://linear.app/changelog"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（12/3 Linear Documents 已在 baseline）",
-      "content_hash": "来源：WebSearch 结果，非官方原文。本次抓取未发现相关变化（12/3 Linear Documents 已在 baseline）",
-      "last_seen_at": "2026-12-16T16:14:20Z",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。最新仍为 11/12 BYOK 与 Mobile Diffs，无 12 月新条目",
+      "content_hash": "来源：WebSearch 结果，非官方原文。最新仍为 11/12 BYOK 与 Mobile Diffs，无 12 月新条目",
+      "last_seen_at": "2026-12-17T16:06:10Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "最新条目仍为 11/12 BYOK，无 12 月新条目"
+      "no_change_reason": "最新仍为 11/12 BYOK 与 Mobile Diffs，无 12 月新条目"
     },
     {
       "id": "producthunt-ai",
@@ -184,7 +164,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新抓取（hn.algolia.com 及官方 feed 域名不在网络白名单），沿用 baseline；无新动态"
+      "no_change_reason": "本次未抓取（HN/RSS 域名不可达，时间优先 crit/hi），沿用 baseline"
     },
     {
       "id": "github-cc-ecosystem",
@@ -202,10 +182,10 @@
       ],
       "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, DietrichGebert/ponytail, Egonex-AI/Understand-Anything, GaoSSR/best-claude-hud, Graphify-Labs/graphify, IWhitebird/claude-jr, Innovology/claude-dispatcher, JuliusBrussee/caveman, Leonxlnx/taste-skill, NousResearch/hermes-agent, NovusEdge/glowup, Panniantong/Agent-Reach, Postmodum37/simple-claude-code-statusline, Sumit4codes/antiroute, Surething-io/cockpit, addyosmani/agent-skills, affaan-m/ECC, alchaincyf/fanbox, alexjbarnes/cockpit, alliecatowo/glassy, arikechen/ATF, artengin/claude-starred, c4rl05/agent-race-control, career-ops-hq/career-ops, cheaper-inference/OmniRoute, cosmix/loom, dotdevdotdev/agentwire-dev, emanuelrechsteiner/claude-rcode, farion1231/cc-switch, foolish-dev/teleia, garrytan/gstack, handmux/handmux, headroomlabs-ai/headroom, heygen-com/hyperframes, iAmCorey/kooky, itguyvv/CodeCockpit, kounetsuman/zashiki, larchanka/ppc-code-ai-agent, levibe/claude-code-statusline, luojiahai/code-by-wire, martinbon39/agora, morluto/rea, nashory/agent-cockpit, nextlevelbuilder/ui-ux-pro-max-skill, paperclipai/paperclip, pedro-rodiguero/agent-cockpit, pingdotgg/t3code, rayngnpc/mkcrew, realZillionX/InspireSkill, rtk-ai/rtk, ruvnet/RuView, ruvnet/ruflo, shehab267/ccbrief, stablyai/orca, thedotmack/claude-mem, trevormil/TerMinal, tt-a1i/archify, wallacemartinss/cc-cockpit, wilsen0/moku, arikechen/ATF, luojiahai/code-by-wire, developer-hq/DevAtlas, cathrynlavery/diagram-design, jiliangarette/claude-code-pane, RiceGrainRain/alfred-tui",
       "content_hash": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, DietrichGebert/ponytail, Egonex-AI/Understand-Anything, GaoSSR/best-claude-hud, Graphify-Labs/graphify, IWhitebird/claude-jr, Innovology/cl",
-      "last_seen_at": "2026-12-16T16:14:20Z",
+      "last_seen_at": "2026-12-17T16:06:10Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "来源：GitHub 开源仓库，非官方。本次新出现仓库（stepasha314-tech/MetaAi、Army161/ruflo、rootkiller6788/ruflo）均 0 star 且 8 月后无更新，不满足近期活跃过滤；其余均在 baseline。WebFetch 页面截断，仅读到部分 items。",
+      "no_change_reason": "本次 4 条查询（各仅读前 ~18 条）所见仓库均已在 baseline raw_snapshot 中，无新增",
       "raw_snapshot_full_names": [
         "Aquaticats/Monochromatic",
         "DietrichGebert/ponytail",
@@ -285,7 +265,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新抓取（hn.algolia.com 及官方 feed 域名不在网络白名单），沿用 baseline；无新动态"
+      "no_change_reason": "本次未抓取（HN/RSS 域名不可达，时间优先 crit/hi），沿用 baseline"
     },
     {
       "id": "slack",
@@ -301,7 +281,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新抓取（hn.algolia.com 及官方 feed 域名不在网络白名单），沿用 baseline；无新动态"
+      "no_change_reason": "本次未抓取（HN/RSS 域名不可达，时间优先 crit/hi），沿用 baseline"
     },
     {
       "id": "reflect",
@@ -317,7 +297,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新抓取（hn.algolia.com 及官方 feed 域名不在网络白名单），沿用 baseline；无新动态"
+      "no_change_reason": "本次未抓取（HN/RSS 域名不可达，时间优先 crit/hi），沿用 baseline"
     },
     {
       "id": "raycast",
@@ -333,7 +313,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新抓取（hn.algolia.com 及官方 feed 域名不在网络白名单），沿用 baseline；无新动态"
+      "no_change_reason": "本次未抓取（HN/RSS 域名不可达，时间优先 crit/hi），沿用 baseline"
     },
     {
       "id": "replit",
@@ -349,7 +329,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新抓取（hn.algolia.com 及官方 feed 域名不在网络白名单），沿用 baseline；无新动态"
+      "no_change_reason": "本次未抓取（HN/RSS 域名不可达，时间优先 crit/hi），沿用 baseline"
     },
     {
       "id": "superwhisper",
@@ -365,7 +345,7 @@
       "last_seen_at": "2026-12-12T16:20:00Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次未重新抓取（hn.algolia.com 及官方 feed 域名不在网络白名单），沿用 baseline；无新动态"
+      "no_change_reason": "本次未抓取（HN/RSS 域名不可达，时间优先 crit/hi），沿用 baseline"
     }
   ],
   "alerts": []
