@@ -1,0 +1,26 @@
+{
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "generated_at": "2026-12-21T15:10:00Z",
+  "narrative": "本周日报无任何 alert，也无威胁等级变动（各竞品 threat_changed 均为 false），无结构性威胁变化，维持观察。有变化的竞品共 6 家（OpenAI、Gemini、Claude、Windsurf、Cursor、Linear），变化集中在「agent 后台持续执行 + 可监控/可停止」：OpenAI 12/15–16 的 Dots agent 新增 activity view（「monitor ongoing tasks through a new activity view and stop any of them」），Gemini 12/16–17 的 Agent「will keep working even when a user locks their phone and will notify them of updates」。推断：大厂正把「人监督后台 agent」做成消费级 UX，这是对 meee2 锚点 5（peripheral 层）叙事空间的挤压，但这些原文只涉及任务监控，未见 session 同构或 live link 表述。Cursor 12/20 的「Multiplayer Agents Everywhere you Work」与 Linear 12/3 Documents（人与 agent 共同处理同一文档）弱触及锚点 1/2，但前者为单一二手来源、待官方确认。另需注意：本周多数日期 hn.algolia.com、openai.com 等被网络白名单拦截，抓取覆盖不完整，「无新动态」不等于确无动态。",
+  "recommendations": [
+    {
+      "headline": "在 Routine 环境网络设置中放行被拦截的域名",
+      "detail": "本周每天都有 hn.algolia.com、openai.com、github.blog、raycast.com、producthunt.com 等 ENOTFOUND，12 家竞品多日只能沿用 baseline，Product Hunt 新入场者雷达基本失效。建议本周内放行，否则 Diff 优先原则下的「无变化」结论不可靠。",
+      "priority": "hi",
+      "basis": "依据：日报 summary.note，2026-12-14 至 2026-12-20 每日均记录白名单拦截"
+    },
+    {
+      "headline": "核对 Cursor「Multiplayer Agents」是否属实并评估威胁等级",
+      "detail": "该条目仅来自第三方 tracker，且 tracker 自身被标为不可靠。下周日报应优先抓取 Cursor 官方 changelog；若确认 agent 作为队友与人同处一个协作图，需按锚点 1 重新评估 Cursor 的重叠度。",
+      "priority": "md",
+      "basis": "依据：Cursor 2026-12-20 的 new_feature「Multiplayer Agents Everywhere you Work」（单一来源，待官方确认）"
+    },
+    {
+      "headline": "把「后台 agent 的监控/停止」纳入 peripheral 层差异化叙事",
+      "detail": "OpenAI 与 Gemini 同周推出后台任务可见性，说明这一需求被大厂验证。meee2 的差异点应落在「跨工具、5 字戳任何 session、人在 agent 图内」而非单工具内的任务面板，建议在对外表述中明确区分。",
+      "priority": "lo",
+      "basis": "依据：OpenAI 2026-12-15/16 Dots activity view；Gemini 2026-12-16/17 Gemini Agent 后台执行并通知"
+    }
+  ]
+}
