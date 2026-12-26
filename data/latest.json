@@ -1,14 +1,14 @@
 {
-  "report_date": "2026-12-25",
-  "generated_at": "2026-12-25T16:05:03Z",
+  "report_date": "2026-12-26",
+  "generated_at": "2026-12-26T16:05:07Z",
   "summary": {
     "total_tracked": 15,
     "fetched_ok": 15,
     "fetch_error": 0,
     "skipped": 0,
-    "has_changes": 3,
-    "new_alerts": 1,
-    "note": "hn.algolia.com、openai.com、github.blog、www.producthunt.com 在本会话中无法解析（ENOTFOUND），需在 Routine 环境网络设置放行。GitHub 生态走 api.github.com，其余 14 家走 WebSearch 兜底；引文为搜索结果标题或摘要，非官方原文。"
+    "has_changes": 2,
+    "new_alerts": 0,
+    "note": "hn.algolia.com、openai.com、github.blog、www.producthunt.com 在本会话中无法解析（ENOTFOUND），需在 Routine 环境网络设置放行。GitHub 生态走 GitHub Search API，其余 14 家走 WebSearch 兜底；引文为搜索结果标题或摘要，非官方原文。"
   },
   "competitors": [
     {
@@ -20,14 +20,15 @@
       "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
-        "https://cursor.com/docs/release-notes"
+        "https://cursor.com/docs/release-notes",
+        "https://cursor.com/docs/agent-sdk/changelog"
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。cursor.com 12/7 changelog「Multiplayer Agents Everywhere you Work」：多名队友在 Slack/Teams/Linear/GitHub/Jira 中引导同一个 Cloud Agent run；Slack/Teams 用 @Build（原 Cursor），GitHub PR 用 @cursor；agent 以团队服务账号运行，按当前引导者鉴权与计费；不再加载个人 secrets/文件/skills。部分来源称产品更名 Grok Build。",
       "content_hash": "来源：WebSearch 结果，非官方原文。cursor.com 12/7 changelog「Multiplayer Agents Everywhere you Work」：多名队友在 Slack/Teams/Linear/GitHub/Jira 中引导同一个 Cloud Agent run；Slack/Teams 用 @Build（原 Cursor），GitHub PR 用 @cursor；a",
-      "last_seen_at": "2026-12-25T16:05:03Z",
+      "last_seen_at": "2026-12-26T16:05:07Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "仍以 12/7 多人协同 Cloud Agent 与更名 Grok Build 为主，均已在 baseline；第三方另列 12/13 条目，内容与 12/7 重合且未经核实。"
+      "no_change_reason": "仅见 12/7 多人 Cloud Agent 与更名 Grok Build（已在 baseline），以及 Agent SDK 0.8.4/0.8.5 的 memory hooks 与 CLI 文案小改。"
     },
     {
       "id": "openai",
@@ -42,10 +43,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。12/22（第三方 Releasebot，官方 release notes 未见）桌面端 dot 经许可可跟会：转写、私下答疑、在 ChatGPT Space 生成笔记和行动项。",
       "content_hash": "来源：WebSearch 结果，非官方原文。12/22（第三方 Releasebot，官方 release notes 未见）桌面端 dot 经许可可跟会：转写、私下答疑、在 ChatGPT Space 生成笔记和行动项。",
-      "last_seen_at": "2026-12-25T16:05:03Z",
+      "last_seen_at": "2026-12-26T16:05:07Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "最新条目仍为 12/22 dot 跟会（已在 baseline）；未见 12/23–25 发布。"
+      "no_change_reason": "未见 12/24–26 条目；12/22 dot 跟会已在 baseline，12/23 声音生成与 watch_keywords 无关。"
     },
     {
       "id": "windsurf",
@@ -53,18 +54,29 @@
       "category": "orchestrator",
       "threat": "crit",
       "threat_changed": false,
-      "has_changes": false,
+      "has_changes": true,
       "fetch_status": "ok",
       "fetched_urls": [
-        "https://docs.devin.ai/desktop/changelog-next",
-        "https://releasebot.io/updates/devin/devin-desktop"
+        "https://docs.devin.ai/desktop/changelog",
+        "https://mindpattern.ai/s/2026-12-22-devin-desktop-3-18-2-gives-local-devin-sessions-computer-use-on-macos-windows-and-lin"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。Devin Desktop（原 Windsurf）12 月：3.17.16/3.17.19 增加带预算控制的 Devin Outcomes、归档 Bot 只读会话、会话内音频播放；3.17.21/3.17.22 为修复；Next 3.18.1002（12/21）关闭标签页释放内存。",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。Devin Desktop（原 Windsurf）：3.18.2（12/21）Devin Local 会话支持 computer use（macOS/Windows/Linux，操控应用前需批准）；12/25 稳定版增加「Remove all attachments」、加固从 Windsurf 迁移；此前 12/14 Devin Outcomes。",
       "content_hash": "来源：WebSearch 结果，非官方原文。Devin Desktop（原 Windsurf）12 月：3.17.16/3.17.19 增加带预算控制的 Devin Outcomes、归档 Bot 只读会话、会话内音频播放；3.17.21/3.17.22 为修复；Next 3.18.1002（12/21）关闭标签页释放内存。",
-      "last_seen_at": "2026-12-25T16:05:03Z",
-      "changes": [],
-      "key_findings": [],
-      "no_change_reason": "仅见修复与 12/14 Devin Outcomes，均已在 baseline；第三方版本号互相矛盾。"
+      "last_seen_at": "2026-12-26T16:05:07Z",
+      "changes": [
+        {
+          "type": "new_feature",
+          "description": "Devin Desktop 3.18.2（12/21）：本地会话可操控电脑上的应用；12/23 仅有日期不明的二手摘要，本次官方 changelog 搜索结果确认日期",
+          "evidence": "「Devin Local sessions can now use computer use to control applications」（搜索摘要） 推断：本地 agent 的作用范围扩到编辑器之外的应用，但这是代为操作，未见跨工具 artifact live link。",
+          "source_url": "https://docs.devin.ai/desktop/changelog",
+          "meee2_relevance": null,
+          "threat_signal": false
+        }
+      ],
+      "key_findings": [
+        "Devin 本地会话支持 computer use，未触碰 meee2 差异化锚点"
+      ],
+      "no_change_reason": null
     },
     {
       "id": "claude-ai",
@@ -72,31 +84,17 @@
       "category": "orchestrator",
       "threat": "crit",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
-        "https://techcrunch.com/?p=3197251",
-        "https://claude.com/blog/explore-artifacts",
         "https://releasebot.io/updates/anthropic/claude"
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。12/9 Claude Explore（beta，Team/Enterprise）：发现并改编同事分享的 artifact，创作者开启「Show on Explore」后可见，仅展示他人本已有权访问的内容（此前报告漏检）。12/22 Projects 互发消息；12/21 3D Builds artifact、Opus 5.6/Sonnet 5.6；12/17 语音任务。",
       "content_hash": "来源：WebSearch 结果，非官方原文。12/9 Claude Explore（beta，Team/Enterprise）：发现并改编同事分享的 artifact，创作者开启「Show on Explore」后可见，仅展示他人本已有权访问的内容（此前报告漏检）。12/22 Projects 互发消息；12/21 3D Builds artifact、Opus 5.6/Sonnet 5.6；12",
-      "last_seen_at": "2026-12-25T16:05:03Z",
-      "changes": [
-        {
-          "type": "new_feature",
-          "description": "补记漏检：12/9 Claude Explore（beta），Team/Enterprise 成员可发现同事分享的 artifact 并改编为己用",
-          "evidence": "「discover artifacts made by their colleagues and adapt them」（搜索摘要）推断：跨 owner 的 artifact 复用进入 Claude 产品内；从描述看是改编副本，未见 live link，也限于同一组织、Claude 内部。",
-          "source_url": "https://techcrunch.com/?p=3197251",
-          "meee2_relevance": "锚点4（跨 owner artifact pull）部分触碰；未见锚点2 live link",
-          "threat_signal": true
-        }
-      ],
-      "key_findings": [
-        "漏检补记：Claude Explore 让同事间 artifact 可发现、可改编",
-        "仍未见跨工具 live link"
-      ],
-      "no_change_reason": null
+      "last_seen_at": "2026-12-26T16:05:07Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "Projects 互发消息、语音任务、3D Builds、新默认模型均已在 baseline；未见 12/23–26 新功能。"
     },
     {
       "id": "github-copilot",
@@ -104,28 +102,17 @@
       "category": "orchestrator",
       "threat": "hi",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
         "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。12/24 Copilot for JetBrains：Automations cron 触发；agent 会话 assisted approvals GA；共享远程会话在 IDE 重启后保留，另一设备打开即恢复。此前 12/15 cloud agent 终端/端口转发 GA。",
       "content_hash": "来源：WebSearch 结果，非官方原文。12/24 Copilot for JetBrains：Automations cron 触发；agent 会话 assisted approvals GA；共享远程会话在 IDE 重启后保留，另一设备打开即恢复。此前 12/15 cloud agent 终端/端口转发 GA。",
-      "last_seen_at": "2026-12-25T16:05:03Z",
-      "changes": [
-        {
-          "type": "new_feature",
-          "description": "12/24 JetBrains 版：agent 会话 assisted approvals GA，共享远程会话跨 IDE 重启保留并可由其他设备恢复",
-          "evidence": "「Shared remote access sessions stay available after an IDE restart」（搜索摘要）推断：加强同一用户跨设备接续自己的 session，未见跨 owner 或跨工具协议。",
-          "source_url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-          "meee2_relevance": null,
-          "threat_signal": false
-        }
-      ],
-      "key_findings": [
-        "会话持续性与审批增强，未触碰差异化锚点"
-      ],
-      "no_change_reason": null
+      "last_seen_at": "2026-12-26T16:05:07Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "12/24 JetBrains 更新已在 baseline；CLI 1.0.130 为会话续接与启动修复（第三方摘要）。"
     },
     {
       "id": "gemini",
@@ -136,14 +123,14 @@
       "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
-        "https://workspaceupdates.googleblog.com/2026/12/"
+        "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。12/9 Gemini agent 进入 Workspace Business 方案并推出 minis（预览）：team minis 有独立 Workspace 账号、邮箱、Drive 与云电脑；12/11 周报：Sheets canvas 可发布为独立只读链接。",
       "content_hash": "来源：WebSearch 结果，非官方原文。12/9 Gemini agent 进入 Workspace Business 方案并推出 minis（预览）：team minis 有独立 Workspace 账号、邮箱、Drive 与云电脑；12/11 周报：Sheets canvas 可发布为独立只读链接。",
-      "last_seen_at": "2026-12-25T16:05:03Z",
+      "last_seen_at": "2026-12-26T16:05:07Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "Gemini agent、minis 与 Sheets canvas 多语言均已在 baseline。"
+      "no_change_reason": "仅见 12/9 Gemini agent / minis，已在 baseline。"
     },
     {
       "id": "linear",
@@ -159,10 +146,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。第三方定价 tracker：12/10 Cloud coding agent 与 Automations 改为按用量计费；12/20–21 AI Review agent 对免费版开放。Workbench 与 Linear Documents 已在 baseline。",
       "content_hash": "来源：WebSearch 结果，非官方原文。第三方定价 tracker：12/10 Cloud coding agent 与 Automations 改为按用量计费；12/20–21 AI Review agent 对免费版开放。Workbench 与 Linear Documents 已在 baseline。",
-      "last_seen_at": "2026-12-25T16:05:03Z",
+      "last_seen_at": "2026-12-26T16:05:07Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "Documents、Workbench、定价调整均已在 baseline。"
+      "no_change_reason": "Workbench、Documents、定价调整已在 baseline；未见更新条目。"
     },
     {
       "id": "producthunt-ai",
@@ -170,29 +157,17 @@
       "category": "new_entrant_watch",
       "threat": "md",
       "threat_changed": false,
-      "has_changes": true,
+      "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
-        "https://github.com/HuggerHustle/ai-radar/issues/556",
-        "https://github.com/HuggerHustle/ai-radar/issues/563"
+        "https://www.producthunt.com/products/agent-bar"
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。PH feed 不可达。第三方摘要：12/23 WhatsUp（开源菜单栏工具，找出让 Mac 发热的 AI agent）；12/24 rex-chat（Rex 的 AI 会话以 iMessage 式聊天呈现）。此前已记：Perplexity Multiplayer Teammates、Little Guard、Mira。",
       "content_hash": "来源：WebSearch 结果，非官方原文。PH feed 不可达。第三方摘要：12/23 WhatsUp（开源菜单栏工具，找出让 Mac 发热的 AI agent）；12/24 rex-chat（Rex 的 AI 会话以 iMessage 式聊天呈现）。此前已记：Perplexity Multiplayer Teammates、Little Guard、Mira。",
-      "last_seen_at": "2026-12-25T16:05:03Z",
-      "changes": [
-        {
-          "type": "new_entrant",
-          "description": "WhatsUp：开源菜单栏工具，定位让 Mac 发热的 AI agent（命中 menu bar、agent；重叠很低，暂不建议加入 sources.json）",
-          "evidence": "「helps you find the AI agent making your Mac run hot」（搜索摘要）推断：是性能排查工具，不提供对 session 发消息或协作。",
-          "source_url": "https://github.com/HuggerHustle/ai-radar/issues/556",
-          "meee2_relevance": "锚点5（菜单栏）弱相关",
-          "threat_signal": false
-        }
-      ],
-      "key_findings": [
-        "未发现与 meee2 高度重叠的新品"
-      ],
-      "no_change_reason": null
+      "last_seen_at": "2026-12-26T16:05:07Z",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "PH feed 不可达；WebSearch 未见可确认为 12/25–26 的上新。所见菜单栏 agent 小工具（保持唤醒、状态查看类）日期不明，重叠低。"
     },
     {
       "id": "github-cc-ecosystem",
@@ -208,12 +183,12 @@
         "https://api.github.com/search/repositories?q=claude+code+cockpit+terminal&sort=stars&order=desc&per_page=25",
         "https://api.github.com/search/repositories?q=claude+code+meta-harness+agent+swarm&sort=stars&order=desc&per_page=20"
       ],
-      "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, Army161/ruflo, DietrichGebert/ponytail, G-man3207/oh-my-blood, GaoSSR/best-claude-hud, Graphify-Labs/graphify, Hemang2904/cockpit, IWhitebird/claude-jr, Innovology/claude-dispatcher, JoaoHenriqueBarbosa/agent-42, JuliusBrussee/caveman, KnowifyLab/Understand-Anything, Leonxlnx/taste-skill, NousResearch/hermes-agent, NovusEdge/glowup, Panniantong/Agent-Reach, Postmodum37/simple-claude-code-statusline, RiceGrainRain/alfred-tui, Rurutia-Artemis/rurutia, TurboKach/claude-code-statusline, WillBe89/gitsidian, addyosmani/agent-skills, affaan-m/ECC, alchaincyf/fanbox, alexjbarnes/cockpit, alliecatowo/glassy, arikechen/ATF, artengin/claude-starred, atxtechbro/test-ink-flickering, bitcoin21ideas/claude-statusline, c4rl05/agent-race-control, career-ops-hq/career-ops, cheaper-inference/OmniRoute, cosmix/loom, developer-hq/DevAtlas, dotdevdotdev/agentwire-dev, emanuelrechsteiner/claude-rcode, farion1231/cc-switch, ferreirafabio/tailgrid, foolish-dev/teleia, garavitgabriel/rexdeck, garrytan/gstack, handmux/handmux, henomis/cicoria, heygen-com/hyperframes, iAmCorey/kooky, itguyvv/CodeCockpit, jiliangarette/claude-code-pane, kounetsuman/zashiki, larchanka/ppc-code-ai-agent, lldong/tiny-trae, luojiahai/code-by-wire, martinbon39/agora, morluto/rea, mvanhorn/last30days-skill, nashory/agent-cockpit, nextlevelbuilder/ui-ux-pro-max-skill, paperclipai/paperclip, pedro-rodiguero/agent-cockpit, pingdotgg/t3code, realZillionX/InspireSkill, rootkiller6788/ruflo, rtk-ai/rtk, ruvnet/RuView, ruvnet/ruflo, shehab267/ccbrief, stablyai/orca, startupfundraising/claude-code-chat-bridge, stepasha314-tech/MetaAi, thedotmack/claude-mem, trevormil/TerMinal, tt-a1i/archify, wallacemartinss/cc-cockpit, wilsen0/moku, blader/humanizer",
+      "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, Army161/ruflo, DietrichGebert/ponytail, G-man3207/oh-my-blood, GaoSSR/best-claude-hud, Graphify-Labs/graphify, Hemang2904/cockpit, IWhitebird/claude-jr, Innovology/claude-dispatcher, JoaoHenriqueBarbosa/agent-42, JuliusBrussee/caveman, KnowifyLab/Understand-Anything, Leonxlnx/taste-skill, NousResearch/hermes-agent, NovusEdge/glowup, Panniantong/Agent-Reach, Postmodum37/simple-claude-code-statusline, RiceGrainRain/alfred-tui, Rurutia-Artemis/rurutia, TurboKach/claude-code-statusline, WillBe89/gitsidian, addyosmani/agent-skills, affaan-m/ECC, alchaincyf/fanbox, alexjbarnes/cockpit, alliecatowo/glassy, arikechen/ATF, artengin/claude-starred, atxtechbro/test-ink-flickering, bitcoin21ideas/claude-statusline, blader/humanizer, c4rl05/agent-race-control, career-ops-hq/career-ops, cheaper-inference/OmniRoute, cosmix/loom, developer-hq/DevAtlas, dotdevdotdev/agentwire-dev, emanuelrechsteiner/claude-rcode, farion1231/cc-switch, ferreirafabio/tailgrid, foolish-dev/teleia, garavitgabriel/rexdeck, garrytan/gstack, handmux/handmux, henomis/cicoria, heygen-com/hyperframes, iAmCorey/kooky, itguyvv/CodeCockpit, jiliangarette/claude-code-pane, kounetsuman/zashiki, larchanka/ppc-code-ai-agent, lldong/tiny-trae, luojiahai/code-by-wire, martinbon39/agora, morluto/rea, nashory/agent-cockpit, nextlevelbuilder/ui-ux-pro-max-skill, paperclipai/paperclip, pedro-rodiguero/agent-cockpit, pingdotgg/t3code, realZillionX/InspireSkill, rootkiller6788/ruflo, rtk-ai/rtk, ruvnet/RuView, ruvnet/ruflo, shehab267/ccbrief, stablyai/orca, startupfundraising/claude-code-chat-bridge, stepasha314-tech/MetaAi, thedotmack/claude-mem, trevormil/TerMinal, tt-a1i/archify, wallacemartinss/cc-cockpit, wilsen0/moku",
       "content_hash": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, Army161/ruflo, DietrichGebert/ponytail, G-man3207/oh-my-blood, GaoSSR/best-claude-hud, Graphify-Labs/graphify, Hemang2904/cockpit, IWhitebi",
-      "last_seen_at": "2026-12-25T16:05:03Z",
+      "last_seen_at": "2026-12-26T16:05:07Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "四个查询合并后，可见结果中仅 blader/humanizer 为 baseline 未出现（写作类 skill，与 meee2 无重叠）。",
+      "no_change_reason": "四个查询合并 74 个仓库，过滤后无历史报告中未出现过的活跃新仓库。",
       "raw_snapshot_full_names": [
         "Aquaticats/Monochromatic",
         "Army161/ruflo",
@@ -306,14 +281,15 @@
       "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
-        "https://www.notion.com/releases"
+        "https://www.notion.com/releases",
+        "https://releasebot.io/updates/notion"
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。12/16 Custom Blocks（beta）：用 Notion Agent 或编码 agent 从工作区数据生成自定义 block/数据库视图/整页。12/1 Notetaker 与 Agents 重做：agent 自带电脑与浏览器、最长 24 小时任务。昨日报告称无 12 月发布，系漏检。",
       "content_hash": "来源：WebSearch 结果，非官方原文。12/16 Custom Blocks（beta）：用 Notion Agent 或编码 agent 从工作区数据生成自定义 block/数据库视图/整页。12/1 Notetaker 与 Agents 重做：agent 自带电脑与浏览器、最长 24 小时任务。昨日报告称无 12 月发布，系漏检。",
-      "last_seen_at": "2026-12-25T16:05:03Z",
+      "last_seen_at": "2026-12-26T16:05:07Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次搜索未返回 12 月条目（索引不全，不代表无发布）；沿用 baseline。"
+      "no_change_reason": "Custom Blocks 与 Notetaker 已在 baseline；第三方称 12/10 接入 Claude/Cursor External Agents，未经官方核实，暂不计为变化。"
     },
     {
       "id": "slack",
@@ -321,17 +297,29 @@
       "category": "comms",
       "threat": "md",
       "threat_changed": false,
-      "has_changes": false,
+      "has_changes": true,
       "fetch_status": "ok",
       "fetched_urls": [
-        "https://slack.com/blog/news/slackbot-proactive-ai-updates"
+        "https://docs.slack.dev/changelog/",
+        "https://releasebot.io/updates/slack"
       ],
-      "raw_snapshot": "来源：WebSearch 结果，非官方原文。12/9 Slackbot agent 扩展至全员，新增管理员设置、Trace API、Feedback API；经 Slack MCP server 的 agent 可执行 Salesforce 操作。昨日报告称无 12 月公告，系漏检。",
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。docs.slack.dev：12/4 agent thread 支持多 agent 堆叠、线程命名、新思考界面、原生停止按钮；12/11 自建 agent 平台可经 Add to Slack 接入，由 manager app 为每个 agent 创建安装应用。12/9 Slackbot agent 全员开放、Trace/Feedback API。",
       "content_hash": "来源：WebSearch 结果，非官方原文。12/9 Slackbot agent 扩展至全员，新增管理员设置、Trace API、Feedback API；经 Slack MCP server 的 agent 可执行 Salesforce 操作。昨日报告称无 12 月公告，系漏检。",
-      "last_seen_at": "2026-12-25T16:05:03Z",
-      "changes": [],
-      "key_findings": [],
-      "no_change_reason": "本次搜索未返回 12 月条目（索引不全，不代表无发布）；沿用 baseline。"
+      "last_seen_at": "2026-12-26T16:05:07Z",
+      "changes": [
+        {
+          "type": "new_feature",
+          "description": "漏检补记：Slack 12/4–12/11 开发者平台更新，支持同一 thread 多 agent，以及第三方 agent 平台批量接入",
+          "evidence": "「Agent threads got multi-agent stacking, thread naming…」（搜索摘要） 推断：Slack 在让多个 agent 与人处于同一对话，与锚点1部分重叠；仍以消息线程为载体。",
+          "source_url": "https://docs.slack.dev/changelog/",
+          "meee2_relevance": "锚点1（人与 AI 同一协议）部分重叠",
+          "threat_signal": false
+        }
+      ],
+      "key_findings": [
+        "Slack 支持多 agent 进入同一 thread，并开放外部 agent 平台接入（此前报告漏记）"
+      ],
+      "no_change_reason": null
     },
     {
       "id": "reflect",
@@ -346,10 +334,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。未见 12 月发布；Reflect Open 博文已在 baseline。",
       "content_hash": "来源：WebSearch 结果，非官方原文。未见 12 月发布；Reflect Open 博文已在 baseline。",
-      "last_seen_at": "2026-12-25T16:05:03Z",
+      "last_seen_at": "2026-12-26T16:05:07Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "未见带日期的 12 月发布。"
+      "no_change_reason": "未见带 12 月日期的发布；Reflect Open 已在 baseline。"
     },
     {
       "id": "raycast",
@@ -365,10 +353,10 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。raycast.com：Raycast v2.18（12/17–18）发布独立 Mac 应用 Raycast Agents，面向编码与长任务；凭 Claude 或 ChatGPT 订阅免费用；在独立 git worktree 中工作并给出 diff 审阅；可用浏览器、应用和扩展；Shared projects（早期访问）让队友在同一 thread 协作；后续计划云端执行与手机查看。另：v2.16（12/11）应用可自行接入 Raycast MCP Server。",
       "content_hash": "来源：WebSearch 结果，非官方原文。raycast.com：Raycast v2.18（12/17–18）发布独立 Mac 应用 Raycast Agents，面向编码与长任务；凭 Claude 或 ChatGPT 订阅免费用；在独立 git worktree 中工作并给出 diff 审阅；可用浏览器、应用和扩展；Shared projects（早期访问）让队友在同一 thread 协作；",
-      "last_seen_at": "2026-12-25T16:05:03Z",
+      "last_seen_at": "2026-12-26T16:05:07Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "最新仍为 12/17–18 v2.18 Raycast Agents，已在 baseline。"
+      "no_change_reason": "最新仍为 v2.18 Raycast Agents（12/17–18），已在 baseline。"
     },
     {
       "id": "replit",
@@ -379,14 +367,14 @@
       "has_changes": false,
       "fetch_status": "ok",
       "fetched_urls": [
-        "https://docs.replit.com/updates/2026/12/04/changelog"
+        "https://docs.replit.com/updates/2026/12/18/changelog"
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。第三方：12/11 Microsoft 365 上下文；12/16、12/18 PR 审查；12/17 Cloud Agents 安全扫描（预览，OpenAI 模型）。",
       "content_hash": "来源：WebSearch 结果，非官方原文。第三方：12/11 Microsoft 365 上下文；12/16、12/18 PR 审查；12/17 Cloud Agents 安全扫描（预览，OpenAI 模型）。",
-      "last_seen_at": "2026-12-25T16:05:03Z",
+      "last_seen_at": "2026-12-26T16:05:07Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "本次搜索未返回可读的 12 月新条目。"
+      "no_change_reason": "最新仍为 12/18；PR 审查与安全扫描已在 baseline，语音听写 beta 与 watch_keywords 无关。"
     },
     {
       "id": "superwhisper",
@@ -402,20 +390,11 @@
       ],
       "raw_snapshot": "来源：WebSearch 结果，非官方原文。官方 changelog 最新 3.5.0（11/27）；Releasebot 称 3.5.1（12/3）增加命令行 agent actions、改进实时转写与 AirPods 录音，未经官方核实。",
       "content_hash": "来源：WebSearch 结果，非官方原文。官方 changelog 最新 3.5.0（11/27）；Releasebot 称 3.5.1（12/3）增加命令行 agent actions、改进实时转写与 AirPods 录音，未经官方核实。",
-      "last_seen_at": "2026-12-25T16:05:03Z",
+      "last_seen_at": "2026-12-26T16:05:07Z",
       "changes": [],
       "key_findings": [],
-      "no_change_reason": "官方最新仍为 3.5.0；第三方 3.5.1 已在 baseline。"
+      "no_change_reason": "官方最新仍 3.5.0；3.5.1 仅第三方，已在 baseline。"
     }
   ],
-  "alerts": [
-    {
-      "competitor_id": "claude-ai",
-      "competitor_name": "Claude.ai / Anthropic",
-      "severity": "hi",
-      "headline": "漏检补记：Claude Explore（12/9 beta）让同事间的 artifact 可被发现和改编",
-      "evidence": "「discover artifacts made by their colleagues and adapt them」（搜索摘要）",
-      "action_suggestion": "实测 Explore 改编出的副本是否随原件更新；对外说明 meee2 的区别是跨工具、跨 owner 的 live pull，而非组织内复制改编。"
-    }
-  ]
+  "alerts": []
 }
