@@ -1,0 +1,26 @@
+{
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "generated_at": "2026-12-28T15:06:48Z",
+  "narrative": "本周最值得注意的是 Claude.ai 和 Raycast：Claude Projects 之间可以互相发消息（12/22 beta，限个人方案、同一账号），补记到的 Claude Explore（12/9 beta）让同一组织的同事可发现并改编彼此的 artifact；Raycast 发布独立应用 Raycast Agents 并带早期访问的团队共享项目（12/22 日报），威胁 md→hi，是本周唯一的等级变动。推断：一方产品和外围层玩家正分别从跨 session 通信、跨 owner 复用、团队协作几个侧面靠近锚点 4/5，但日报中仍未见任何一家做到跨工具 artifact live link，也未见人与 AI 在同一协议下同构为 session。另有「人与多 agent 同处一个协作空间」的信号：Cursor 多人引导同一 Cloud Agent run（12/7 发布，本周经官方页面检索结果确认）、Slack 同一 thread 多 agent、Perplexity Multiplayer Teammates、n8n Werk 的 bot 与线程互通（第三方称 Werk 当前仅单用户）。推断：锚点 1 的外围正在变拥挤，差异化表述需要从「人和 agent 能在一起协作」收窄到「人本身是可寻址的 session」加跨工具 live link。数据局限：本周 7 天日报齐全，但引文多为 WebSearch 搜索标题或摘要而非官方原文，多条为补记的旧发布，12/21 还跳过了 7 家 md/lo 竞品。",
+  "recommendations": [
+    {
+      "headline": "本周实测 Claude Explore 与 Projects 互发消息，划清与 meee2 的边界",
+      "detail": "重点验证两件事：Explore 改编出的副本是否随原件更新，Projects 消息能否越出同一账号。据结果改对外表述，突出跨工具、跨 owner 的 live pull 和人在图内，而不是单纯的「session 间通信」或「artifact 复用」。",
+      "priority": "hi",
+      "basis": "依据：Claude.ai 2026-12-23 alert（Projects can now message each other）、2026-12-25 alert（漏检补记 Claude Explore，12/9 beta）"
+    },
+    {
+      "headline": "实测 Raycast Agents，并把 sources.json 中 raycast 调为 hi",
+      "detail": "看它与 Raycast 菜单栏层如何衔接、共享项目能否让队友介入彼此的 agent session，对照 meee2 的 5 字戳任意 session。日报已将威胁升为 hi，但 sources.json 目前仍标 md。",
+      "priority": "hi",
+      "basis": "依据：Raycast 2026-12-22 alert（Raycast Agents 与团队共享项目，威胁 md→hi）"
+    },
+    {
+      "headline": "把 n8n Werk 和 Perplexity Multiplayer Teammates 加入定向跟踪",
+      "detail": "两者都触及人与 agent 同处协作空间，日报建议纳入 sources.json，Werk 建议按 hi 跟踪。纳入后重点看是否出现多用户、菜单栏层或跨工具 live link。",
+      "priority": "md",
+      "basis": "依据：Product Hunt AI 新品雷达 2026-12-27（n8n Werk）、2026-12-24（Perplexity Multiplayer Teammates）的 new_entrant 条目"
+    }
+  ]
+}
