@@ -1,0 +1,331 @@
+{
+  "report_date": "2027-01-02",
+  "generated_at": "2027-01-02T16:05:13Z",
+  "summary": {
+    "total_tracked": 15,
+    "fetched_ok": 15,
+    "fetch_error": 0,
+    "skipped": 0,
+    "has_changes": 2,
+    "new_alerts": 0,
+    "note": "openai.com、hn.algolia.com、github.blog、www.producthunt.com 在本会话中仍无法解析（ENOTFOUND），需在 Routine 环境网络设置中放行；其余同类主源与 fallback 未再尝试。GitHub 生态走 GitHub Search API，其余 14 家走 WebSearch 兜底，内容为搜索结果摘要，非官方原文，可能漏报。"
+  },
+  "competitors": [
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "orchestrator",
+      "threat": "crit",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "未见 12/29 之后的新版本。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://grok.com/product/build/changelog",
+        "https://releasebot.io/updates/xai/grok-build"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。检索未见 12/31–1/2 的新版本；官方 changelog 最新仍为 CLI 2.0.31（12/29）。｜此前已知：产品更名 Grok Build。Grok Build CLI 2.0.31（grok.com 记 12/29，Releasebot 记 12/30）：临时模型容量错误像限流一样自动等待，而非提前失败。桌面版 3.33–3.36 于 12 月发布。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。检索未见 12/31–1/2 的新版本；官方 changelog 最新仍为 CLI 2.0.31（12/29）。｜此前已知：产品更名 Grok Build。Grok Build CLI 2.0.31（grok.com 记 12/29，Releasebot 记 12/30）：临时模型容量错误像限流一样自动等待，而非提前失败。桌面版 3.33–3.36 于 "
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI / ChatGPT",
+      "category": "orchestrator",
+      "threat": "crit",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [
+        "第三方称 ChatGPT Classic 桌面版 1/30 停用、Chat 与 Work 合并（公告日期未知）。"
+      ],
+      "no_change_reason": "未见 12/31 之后的新功能；Classic 停用公告日期未知，仅备注，不计为变化。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://www.online-tech-tips.com/openai-retiring-chatgpt-classic-app-chat-work-merge/"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。未见 12/31–1/2 的新功能。另见第三方称 ChatGPT Classic 桌面版 1/30 停用、Chat 与 Work 合并为单一标签（此前报告未记录，公告日期未知）。｜此前已知：可见最新条目为 12/22 dot 跟会、12/23 Codex 与 Work 的提示词生成音效；12/30 仅有对 12/15 dot 邮件能力页面的改动。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。未见 12/31–1/2 的新功能。另见第三方称 ChatGPT Classic 桌面版 1/30 停用、Chat 与 Work 合并为单一标签（此前报告未记录，公告日期未知）。｜此前已知：可见最新条目为 12/22 dot 跟会、12/23 Codex 与 Work 的提示词生成音效；12/30 仅有对 12/15 dot 邮件能力页面的改动。"
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf (Codeium)",
+      "category": "orchestrator",
+      "threat": "crit",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "未见比 v3.18.13 更新的版本。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://docs.devin.ai/desktop/changelog"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。检索未见 2027-01 条目；官方页顶部仍为 v3.18.13（本次摘要记 12/21，此前记 12/25，日期不一致）。｜此前已知：Devin Desktop：最新稳定版 v3.18.13（12/25）「Remove all attachments」；v3.18.2（12/21）Devin Local computer use；3.17.20（12/14）Devin Outcomes。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。检索未见 2027-01 条目；官方页顶部仍为 v3.18.13（本次摘要记 12/21，此前记 12/25，日期不一致）。｜此前已知：Devin Desktop：最新稳定版 v3.18.13（12/25）「Remove all attachments」；v3.18.2（12/21）Devin Local computer use；3.17.20（12/"
+    },
+    {
+      "id": "claude-ai",
+      "name": "Claude.ai / Anthropic",
+      "category": "orchestrator",
+      "threat": "crit",
+      "threat_changed": false,
+      "has_changes": true,
+      "fetch_status": "ok",
+      "changes": [
+        {
+          "type": "new_feature",
+          "description": "live artifacts（Claude 保存的网页）扩展到本机 Code 会话，可查找、修改、创建；确切日期未确认。推断：artifact 在 chats / tasks / Code 会话间复用面扩大，但限于 Claude 自家产品内，不是跨工具 live link。",
+          "evidence": "「live artifacts, which are web pages Claude saves」（搜索摘要转述，非官方原文逐字）",
+          "source_url": "https://claude.com/docs/cowork/changelog",
+          "meee2_relevance": "锚点2 弱触碰（单一厂商内的 artifact 复用）",
+          "threat_signal": false
+        }
+      ],
+      "key_findings": [
+        "live artifacts 进入本机 Code 会话；建议人工打开官方 changelog 核对日期与跨会话行为。"
+      ],
+      "no_change_reason": null,
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://claude.com/docs/cowork/changelog",
+        "https://releasebot.io/updates/anthropic/claude",
+        "https://claude.com/docs/third-party/claude-desktop/configuration"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。Claude changelog / Releasebot 1 月页：live artifacts 加入用户电脑上的 Code 会话（desktop build v20.10192.0，Claude Code 2.1.358），liveArtifactsEnabled=false 可关闭；日期未确认。｜此前已知：Saved logins（12/18）；「Projects can now message each other」（12/21–22，beta）；Quick Write、实时翻译、语音后台任务（12/17）；advisor 1/5 下线。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。Claude changelog / Releasebot 1 月页：live artifacts 加入用户电脑上的 Code 会话（desktop build v20.10192.0，Claude Code 2.1.358），liveArtifactsEnabled=false 可关闭；日期未确认。｜此前已知：Saved logins（12/18）；「"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "category": "orchestrator",
+      "threat": "hi",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "未见新的 Copilot 发布。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://github.blog/changelog/"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。检索未见 2027-01 changelog 条目。｜此前已知：最新可见为 12/24–26：JetBrains assisted approvals GA、远程会话重启后保留；CLI 1.0.130-x。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。检索未见 2027-01 changelog 条目。｜此前已知：最新可见为 12/24–26：JetBrains assisted approvals GA、远程会话重启后保留；CLI 1.0.130-x。"
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini / AI Studio",
+      "category": "orchestrator",
+      "threat": "hi",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "无新发布。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://www.thurrott.com/a-i/344868/google-launches-consumer-focused-gemini-agent-in-select-markets"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。检索未见 1 月新发布；仍为 12/14 消费端 Gemini Agent。｜此前已知：最新为 12/14 Gemini agent 与 Gemini Live 后台任务；12/18 Gemini Helium 模型成为 agent 默认模型。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。检索未见 1 月新发布；仍为 12/14 消费端 Gemini Agent。｜此前已知：最新为 12/14 Gemini agent 与 Gemini Live 后台任务；12/18 Gemini Helium 模型成为 agent 默认模型。"
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "category": "workspace",
+      "threat": "hi",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "未见比 Orbit 更新的条目。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://linear.app/changelog"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。检索未见 2027-01 条目；可见最新带日期条目为 12/3。｜此前已知：Orbit 发布：Workbench（beta）、Linear Code、Review Agent；Autopilot 仍标注即将推出。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。检索未见 2027-01 条目；可见最新带日期条目为 12/3。｜此前已知：Orbit 发布：Workbench（beta）、Linear Code、Review Agent；Autopilot 仍标注即将推出。"
+    },
+    {
+      "id": "producthunt-ai",
+      "name": "Product Hunt AI 新品雷达",
+      "category": "new_entrant_watch",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": true,
+      "fetch_status": "ok",
+      "changes": [
+        {
+          "type": "new_entrant",
+          "description": "Metal：Mac 上并行跑多个编码 agent（Claude Code、Codex 等）的开发环境，摘要称含 git worktree 隔离、SSH 远程与 Fleets（beta）协同。推断：与 meee2 在「Mac 上管理多个 session」的用户群和入口重叠，未见人作为节点或 artifact live link。建议加入 sources.json 观察。",
+          "evidence": "「Metal: Run coding agents in parallel on your Mac」",
+          "source_url": "https://www.producthunt.com/products/metal-3",
+          "meee2_relevance": "锚点4 弱触碰（跨工具 agent 会话并列管理）",
+          "threat_signal": false
+        },
+        {
+          "type": "new_entrant",
+          "description": "Hum：开源的 agent 间沟通协调工具，提供 rooms、handovers、文件归属标记。推断：触及跨工具 session 协调，是消息层而非 artifact pull。建议加入 sources.json 观察。",
+          "evidence": "「Hum: Let your agents talk to each other」",
+          "source_url": "https://www.producthunt.com/products/hum-9",
+          "meee2_relevance": "锚点4 部分触碰（跨 session / 跨工具协调）",
+          "threat_signal": false
+        }
+      ],
+      "key_findings": [
+        "1/1 榜单出现 Metal（并行编码 agent）与 Hum（agent 互通），均建议观察。",
+        "另有 Grumbo（agent 完成或卡住时把用户拉回的 Mac 小工具）：推断为 peripheral 层需求信号，但做法是打断焦点。"
+      ],
+      "no_change_reason": null,
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://www.producthunt.com/leaderboard/daily/2027/1/1",
+        "https://huntmonitor.co/day/2027-01-01/",
+        "https://www.producthunt.com/products/metal-3",
+        "https://www.producthunt.com/products/hum-9"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。PH feed 不可达。1/1 榜单：Skope, Claude Live Translation（已记录）, Metal, Grumbo, Graphify, Hum（排名各来源不一）。｜此前已知：Roque, Offloop, Tesser, Claude Saved Logins, NVIDIA Open Computer Agent, Firecrawl People Search, 0security。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。PH feed 不可达。1/1 榜单：Skope, Claude Live Translation（已记录）, Metal, Grumbo, Graphify, Hum（排名各来源不一）。｜此前已知：Roque, Offloop, Tesser, Claude Saved Logins, NVIDIA Open Computer Agent, Firec"
+    },
+    {
+      "id": "github-cc-ecosystem",
+      "name": "GitHub Claude Code 生态雷达",
+      "category": "new_entrant_watch",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "四个查询合并 75 个仓库，均已在历史报告中出现过，无新仓库。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://api.github.com/search/repositories?q=topic%3Aclaude-code&sort=stars&order=desc&per_page=25",
+        "https://api.github.com/search/repositories?q=claude+code+terminal+minimal+coding&sort=stars&order=desc&per_page=20",
+        "https://api.github.com/search/repositories?q=claude+code+cockpit+terminal&sort=stars&order=desc&per_page=25",
+        "https://api.github.com/search/repositories?q=claude+code+meta-harness+agent+swarm&sort=stars&order=desc&per_page=20"
+      ],
+      "raw_snapshot": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, Army161/ruflo, DietrichGebert/ponytail, G-man3207/oh-my-blood, GaoSSR/best-claude-hud, Graphify-Labs/graphify, Hemang2904/cockpit, IWhitebird/claude-jr, Innovology/claude-dispatcher, JoaoHenriqueBarbosa/agent-42, JuliusBrussee/caveman, KnowifyLab/Understand-Anything, Krathos-systems/clankyard, Leonxlnx/taste-skill, NousResearch/hermes-agent, NovusEdge/glowup, Panniantong/Agent-Reach, Postmodum37/simple-claude-code-statusline, RiceGrainRain/alfred-tui, Rurutia-Artemis/rurutia, TurboKach/claude-code-statusline, WillBe89/gitsidian, addyosmani/agent-skills, affaan-m/ECC, alchaincyf/fanbox, alexjbarnes/cockpit, alliecatowo/glassy, arikechen/ATF, artengin/claude-starred, atxtechbro/test-ink-flickering, bitcoin21ideas/claude-statusline, blader/humanizer, c4rl05/agent-race-control, career-ops-hq/career-ops, cheaper-inference/OmniRoute, cosmix/loom, developer-hq/DevAtlas, dotdevdotdev/agentwire-dev, emanuelrechsteiner/claude-rcode, farion1231/cc-switch, ferreirafabio/tailgrid, foolish-dev/teleia, garavitgabriel/rexdeck, garrytan/gstack, handmux/handmux, henomis/cicoria, heygen-com/hyperframes, iAmCorey/kooky, itguyvv/CodeCockpit, jiliangarette/claude-code-pane, kounetsuman/zashiki, larchanka/ppc-code-ai-agent, lldong/tiny-trae, luojiahai/code-by-wire, martinbon39/agora, morluto/rea, nashory/agent-cockpit, nextlevelbuilder/ui-ux-pro-max-skill, paperclipai/paperclip, pedro-rodiguero/agent-cockpit, pingdotgg/t3code, realZillionX/InspireSkill, rootkiller6788/ruflo, rtk-ai/rtk, ruvnet/RuView, ruvnet/ruflo, shehab267/ccbrief, stablyai/orca, startupfundraising/claude-code-chat-bridge, stepasha314-tech/MetaAi, thedotmack/claude-mem, trevormil/TerMinal, tt-a1i/archify, wallacemartinss/cc-cockpit, wilsen0/moku",
+      "content_hash": "来源：GitHub 开源仓库，非官方原文。本次 full_name: Aquaticats/Monochromatic, Army161/ruflo, DietrichGebert/ponytail, G-man3207/oh-my-blood, GaoSSR/best-claude-hud, Graphify-Labs/graphify, Hemang2904/cockpit, IWhitebi"
+    },
+    {
+      "id": "notion-ai",
+      "name": "Notion AI",
+      "category": "workspace",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "未见 12/16 之后的官方发布。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://www.notion.com/en-US/releases"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。检索未见 2027-01 release。｜此前已知：最新为 12/16 Custom Blocks（beta）；12/15 MCP 读取页面文件；12/1 agent harness 重做与 Notetaker。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。检索未见 2027-01 release。｜此前已知：最新为 12/16 Custom Blocks（beta）；12/15 MCP 读取页面文件；12/1 agent harness 重做与 Notetaker。"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "category": "comms",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "未见新条目。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://slack.com/blog/news/feature-drop-jan26"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。检索只返回 2026-01 旧文，未见 2027-01 条目。｜此前已知：12/11 Add to Slack（外部 agent 批量入驻）；12/18 Slack CLI v4.17.0；12/21 Block Kit 提问块（第三方 Releasebot）。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。检索只返回 2026-01 旧文，未见 2027-01 条目。｜此前已知：12/11 Add to Slack（外部 agent 批量入驻）；12/18 Slack CLI v4.17.0；12/21 Block Kit 提问块（第三方 Releasebot）。"
+    },
+    {
+      "id": "reflect",
+      "name": "Reflect",
+      "category": "workspace",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "未见可确认的新发布。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://reflect.app/changelog",
+        "https://roadmap.reflect.app/changelog"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。官方 changelog 条目无日期。｜此前已知：未见带 12 月日期的条目；Reflect Open、MCP server 均无日期。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。官方 changelog 条目无日期。｜此前已知：未见带 12 月日期的条目；Reflect Open、MCP server 均无日期。"
+    },
+    {
+      "id": "raycast",
+      "name": "Raycast",
+      "category": "peripheral",
+      "threat": "hi",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "未见比 v2.18 更新的版本。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://www.raycast.com/changelog"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。检索只到第三方记录的 v2.17，未覆盖 baseline 已知的 v2.18；未见 v2.19。｜此前已知：最新仍为 v2.18（12/17–18）Raycast Agents，未见 v2.19。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。检索只到第三方记录的 v2.17，未覆盖 baseline 已知的 v2.18；未见 v2.19。｜此前已知：最新仍为 v2.18（12/17–18）Raycast Agents，未见 v2.19。"
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "category": "orchestrator",
+      "threat": "md",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "未见 12/18 之后的官方条目。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://docs.replit.com/updates/"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。检索只到 2026-08 及更早条目，未见 2027-01 条目。｜此前已知：官方最新为 12/18：Cloud Agents Code Reviewer、安全扫描 waitlist、桌面 Voice beta；12/11 Projects 工具调用分组。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。检索只到 2026-08 及更早条目，未见 2027-01 条目。｜此前已知：官方最新为 12/18：Cloud Agents Code Reviewer、安全扫描 waitlist、桌面 Voice beta；12/11 Projects 工具调用分组。"
+    },
+    {
+      "id": "superwhisper",
+      "name": "Superwhisper",
+      "category": "peripheral",
+      "threat": "lo",
+      "threat_changed": false,
+      "has_changes": false,
+      "fetch_status": "ok",
+      "changes": [],
+      "key_findings": [],
+      "no_change_reason": "未见可核实的新版本。",
+      "last_seen_at": "2027-01-02T16:05:13Z",
+      "fetched_urls": [
+        "https://usefulai.com/tools/superwhisper/updates",
+        "https://superwhisper.com/changelog"
+      ],
+      "raw_snapshot": "来源：WebSearch 结果，非官方原文。第三方镜像记 Linux 1.5.1（12/22）、macOS 3.9.1（12/19）、iOS 3.10（12/16），与官方页摘要的 3.5.0（11/27）版本号体系不一致，无法核实。｜此前已知：官方 changelog 最新 3.5.0（11/27）；第三方记 3.5.1（12/3）命令行 agent actions。",
+      "content_hash": "来源：WebSearch 结果，非官方原文。第三方镜像记 Linux 1.5.1（12/22）、macOS 3.9.1（12/19）、iOS 3.10（12/16），与官方页摘要的 3.5.0（11/27）版本号体系不一致，无法核实。｜此前已知：官方 changelog 最新 3.5.0（11/27）；第三方记 3.5.1（12/3）命令行 agent actions。"
+    }
+  ],
+  "alerts": []
+}
